@@ -41,7 +41,7 @@ const versiones: Version[] = [
       {
         titulo: "3. Dónde se guardan",
         parrafos: [
-          "Toda esta información se queda en tu celular y no se envía a nuestros servidores. Nosotros no la vemos ni la recibimos. La única excepción es el ajedrez en línea, si lo usas (punto 4).",
+          "Toda esta información se queda en tu celular y no se envía a nuestros servidores. Nosotros no la vemos ni la recibimos. Las únicas excepciones son el ajedrez en línea y la tabla mundial, solo si los usas (puntos 4 y 4b).",
           "La voz que lee las instrucciones es la del propio celular, y la música viene dentro de la app: ninguna de las dos usa internet ni envía datos.",
           "Si tienes activada la copia de seguridad de Google en tu celular, Android puede guardar una copia de tu progreso en tu propia cuenta de Google, para recuperarlo si cambias de celular. Esa copia la maneja Android; nosotros no la vemos.",
         ],
@@ -53,6 +53,14 @@ const versiones: Version[] = [
           "Para eso Firebase le asigna al celular un identificador anónimo (un número al azar, sin tu nombre, correo ni teléfono). En la partida se guardan: el código de 6 números, el nombre que se ve en la sala (el que escribiste en Ajustes, o “Jugador” si no escribiste ninguno), si estás conectado y las jugadas.",
           "Esos datos solo los pueden ver quienes están en esa misma partida, viajan cifrados y se usan únicamente para jugar: no se usan para publicidad ni se venden. Si quieres que borremos una partida, escríbenos a " + CORREO + " con su código.",
           "Firebase trata estos datos según la política de Google: https://firebase.google.com/support/privacy",
+        ],
+      },
+      {
+        titulo: "4b. Tabla mundial (solo si entras)",
+        parrafos: [
+          "La tabla mundial es opcional. Si decides entrar, en ella se guardan y se muestran a otras personas: tu nombre de pila (el que escribas, sin apellidos), tus puntos (en total y por juego) y tu gema. Nada más: ni tu correo, ni tu teléfono, ni dónde vives.",
+          "Para reconocerte se usa el mismo identificador anónimo de Firebase del punto 4 (un número al azar). Los datos se guardan en Firebase, de Google, viajan cifrados y no se usan para publicidad ni se venden.",
+          "Puedes salir de la tabla cuando quieras desde la misma pantalla: tu nombre y tus puntos se borran de inmediato. También puedes pedirnos que los borremos escribiendo a " + CORREO + ".",
         ],
       },
       {
@@ -122,7 +130,7 @@ const versiones: Version[] = [
       {
         titulo: "3. Where it is stored",
         parrafos: [
-          "All of this stays on your phone and is not sent to our servers. We do not see or receive it. The only exception is online chess, if you use it (section 4).",
+          "All of this stays on your phone and is not sent to our servers. We do not see or receive it. The only exceptions are online chess and the world ranking, only if you use them (sections 4 and 4b).",
           "If Google backup is turned on on your phone, Android may keep a copy of your progress in your own Google account, so you can recover it if you change phones. Android handles that copy; we never see it.",
           "The voice that reads the instructions is your phone's own voice, and the music is included in the app: neither uses the internet or sends data.",
         ],
@@ -134,6 +142,14 @@ const versiones: Version[] = [
           "For this, Firebase gives the phone an anonymous identifier (a random number, without your name, email or phone number). The game stores: the 6-digit code, the name shown in the room (the one you typed in Settings, or “Player” if you did not type one), whether you are connected, and the moves.",
           "Only the people in that same game can see this data. It travels encrypted and is used only to play: it is not used for advertising and it is never sold. If you want us to delete a game, write to " + CORREO + " with its code.",
           "Firebase processes this data under Google's policy: https://firebase.google.com/support/privacy",
+        ],
+      },
+      {
+        titulo: "4b. World ranking (only if you join)",
+        parrafos: [
+          "The world ranking is optional. If you choose to join, it stores and shows other people: your first name (the one you type, no last names), your points (total and per game) and your gem. Nothing else: not your email, phone or where you live.",
+          "To recognize you, the same anonymous Firebase identifier from section 4 is used (a random number). The data is stored in Google's Firebase, travels encrypted, and is never used for advertising or sold.",
+          "You can leave the ranking at any time from the same screen: your name and points are deleted right away. You can also ask us to delete them by writing to " + CORREO + ".",
         ],
       },
       {
@@ -203,7 +219,7 @@ const versiones: Version[] = [
       {
         titulo: "3. Onde ficam guardados",
         parrafos: [
-          "Tudo isso fica no seu celular e não é enviado aos nossos servidores. Nós não vemos nem recebemos essas informações. A única exceção é o xadrez on-line, se você usar (item 4).",
+          "Tudo isso fica no seu celular e não é enviado aos nossos servidores. Nós não vemos nem recebemos essas informações. As únicas exceções são o xadrez on-line e o ranking mundial, só se você usar (itens 4 e 4b).",
           "Se o backup do Google estiver ativado no seu celular, o Android pode guardar uma cópia do seu progresso na sua própria conta Google, para você recuperar se trocar de celular. Essa cópia é do Android; nós não a vemos.",
           "A voz que lê as instruções é a do próprio celular, e a música vem dentro do app: nenhuma das duas usa internet nem envia dados.",
         ],
@@ -215,6 +231,14 @@ const versiones: Version[] = [
           "Para isso o Firebase dá ao celular um identificador anônimo (um número aleatório, sem seu nome, e-mail ou telefone). Na partida ficam guardados: o código de 6 números, o nome que aparece na sala (o que você escreveu nos Ajustes, ou “Jogador” se não escreveu nenhum), se você está conectado e as jogadas.",
           "Esses dados só podem ser vistos por quem está nessa mesma partida, viajam criptografados e são usados apenas para jogar: não são usados para publicidade nem vendidos. Se quiser que apaguemos uma partida, escreva para " + CORREO + " com o código dela.",
           "O Firebase trata esses dados conforme a política do Google: https://firebase.google.com/support/privacy",
+        ],
+      },
+      {
+        titulo: "4b. Ranking mundial (só se você entrar)",
+        parrafos: [
+          "O ranking mundial é opcional. Se você decidir entrar, ele guarda e mostra a outras pessoas: seu primeiro nome (o que você escrever, sem sobrenomes), seus pontos (no total e por jogo) e sua gema. Nada mais: nem seu e-mail, nem seu telefone, nem onde você mora.",
+          "Para reconhecer você, usa-se o mesmo identificador anônimo do Firebase do item 4 (um número aleatório). Os dados ficam no Firebase, do Google, viajam criptografados e não são usados para publicidade nem vendidos.",
+          "Você pode sair do ranking quando quiser, na mesma tela: seu nome e seus pontos são apagados na hora. Também pode nos pedir que os apaguemos escrevendo para " + CORREO + ".",
         ],
       },
       {
