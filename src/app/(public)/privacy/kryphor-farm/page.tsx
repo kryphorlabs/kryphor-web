@@ -39,7 +39,7 @@ const versiones: Version[] = [
         titulo: "3. Para qué los usamos",
         parrafos: [
           "Solo para que la app funcione: mostrarte tu cuaderno, calcular tus totales y resúmenes, y guardar una copia segura en la nube para que no pierdas tu información si cambias o pierdes el celular.",
-          "No vendemos ni alquilamos tus datos. No los usamos para publicidad personalizada. No los compartimos con terceros, salvo con Google Firebase, que es el servicio donde se almacenan. (La publicidad funciona aparte y no recibe estos datos: ver sección 10.)",
+          "No vendemos ni alquilamos tus datos. No los usamos para publicidad personalizada. No los compartimos con terceros, salvo con Google Firebase, que es el servicio donde se almacenan. (La publicidad funciona aparte y no recibe estos datos: ver sección 10. El clima y el reporte de fallos, que reciben solo el lugar de la finca o datos técnicos, están en la sección 11.)",
         ],
       },
       {
@@ -89,6 +89,14 @@ const versiones: Version[] = [
           "En Europa y otros lugares donde la ley lo pide, la app te pregunta antes de mostrar anuncios, y puedes cambiar tu decisión en Mi finca → Opciones de privacidad de los anuncios. En cualquier país puedes borrar o reiniciar el identificador de publicidad en los ajustes de Google del celular. Cómo usa Google estos datos: https://policies.google.com/technologies/partner-sites",
         ],
       },
+      {
+        titulo: "11. Clima de la semana y reporte de fallos",
+        parrafos: [
+          "Clima (opcional): si escribes el pueblo o la ciudad de tu finca, la app guarda ese lugar (nombre y coordenadas aproximadas del pueblo) y lo envía a Open-Meteo (Suiza) y al Instituto Meteorológico de Noruega para traer el pronóstico, y a OpenStreetMap solo para buscar el lugar. Ellos reciben el lugar, no tu nombre, tu correo ni los datos de tu finca. La app nunca usa el GPS del celular. Puedes cambiar el lugar o apagar el clima en Mi finca.",
+          "Reporte de fallos: si la app se cierra por un error, Google Firebase Crashlytics recibe datos técnicos del fallo (qué parte de la app falló, modelo del celular, versión de Android y de la app) para que podamos corregirlo. Nunca recibe lo que anotaste en la app.",
+          "Teléfono de trabajadores (opcional): si escribes el número de un trabajador, se guarda con los datos de tu finca y solo se usa en tu celular para abrir WhatsApp cuando le mandas un recibo. Pídele permiso antes de guardarlo.",
+        ],
+      },
     ],
   },
   {
@@ -115,7 +123,7 @@ const versiones: Version[] = [
       {
         titulo: "3. Why we use it",
         parrafos: [
-          "Only to make the app work: show your notebook, calculate totals and summaries, and keep a secure cloud copy so you don't lose your data if you change or lose your phone. We do not sell or rent your data, use it for personalized advertising, or share it with third parties other than Google Firebase, where it is stored. (Advertising works separately and never receives this data: see section 7.)",
+          "Only to make the app work: show your notebook, calculate totals and summaries, and keep a secure cloud copy so you don't lose your data if you change or lose your phone. We do not sell or rent your data, use it for personalized advertising, or share it with third parties other than Google Firebase, where it is stored. (Advertising works separately and never receives this data: see section 7. Weather and crash reports, which only receive the farm’s place or technical data, are in section 8.)",
         ],
       },
       {
@@ -148,6 +156,14 @@ const versiones: Version[] = [
           "In Europe and other places where the law requires it, the app asks you before showing ads, and you can change your choice in My farm → Ad privacy choices. In any country you can delete or reset the advertising ID in your phone's Google settings. How Google uses this data: https://policies.google.com/technologies/partner-sites",
         ],
       },
+      {
+        titulo: "8. Weather and crash reports",
+        parrafos: [
+          "Weather (optional): if you type the town or city of your farm, the app stores that place (name and approximate coordinates of the town) and sends it to Open-Meteo (Switzerland) and the Norwegian Meteorological Institute to get the forecast, and to OpenStreetMap only to look up the place. They receive the place, not your name, email or farm data. The app never uses the phone's GPS. You can change the place or turn the weather off in My farm.",
+          "Crash reports: if the app closes because of an error, Google Firebase Crashlytics receives technical data about the crash (which part of the app failed, phone model, Android and app version) so we can fix it. It never receives what you logged in the app.",
+          "Workers' phone numbers (optional): if you type a worker's number, it is stored with your farm data and only used on your phone to open WhatsApp when you send them a receipt. Ask for their permission before saving it.",
+        ],
+      },
     ],
   },
   {
@@ -174,7 +190,7 @@ const versiones: Version[] = [
       {
         titulo: "3. Para que usamos",
         parrafos: [
-          "Apenas para o aplicativo funcionar: mostrar seu caderno, calcular totais e resumos e guardar uma cópia segura na nuvem. Não vendemos nem alugamos seus dados, não os usamos para publicidade personalizada e não os compartilhamos com terceiros, exceto o Google Firebase, onde ficam armazenados. (A publicidade funciona à parte e nunca recebe esses dados: veja a seção 7.)",
+          "Apenas para o aplicativo funcionar: mostrar seu caderno, calcular totais e resumos e guardar uma cópia segura na nuvem. Não vendemos nem alugamos seus dados, não os usamos para publicidade personalizada e não os compartilhamos com terceiros, exceto o Google Firebase, onde ficam armazenados. (A publicidade funciona à parte e nunca recebe esses dados: veja a seção 7. A previsão do tempo e os relatórios de falhas, que recebem só o lugar da fazenda ou dados técnicos, estão na seção 8.)",
         ],
       },
       {
@@ -205,6 +221,14 @@ const versiones: Version[] = [
           "Para mostrar e medir os anúncios, o Google AdMob pode receber o identificador de publicidade do celular, o endereço IP e dados gerais do aparelho (modelo, idioma, sistema). O aplicativo pede ao Google anúncios não personalizados, que não se baseiam em um perfil seu.",
           "Os dados da sua fazenda (culturas, animais, contas, trabalhadores) nunca são compartilhados com o Google AdMob nem com nenhum anunciante.",
           "Na Europa e em outros lugares onde a lei exige, o aplicativo pergunta antes de mostrar anúncios, e você pode mudar sua escolha em Minha fazenda → Opções de privacidade dos anúncios. Em qualquer país você pode apagar ou redefinir o identificador de publicidade nas configurações do Google do celular. Como o Google usa esses dados: https://policies.google.com/technologies/partner-sites",
+        ],
+      },
+      {
+        titulo: "8. Previsão do tempo e relatórios de falhas",
+        parrafos: [
+          "Tempo (opcional): se você escrever a cidade da sua fazenda, o aplicativo guarda esse lugar (nome e coordenadas aproximadas da cidade) e o envia ao Open-Meteo (Suíça) e ao Instituto Meteorológico da Noruega para trazer a previsão, e ao OpenStreetMap apenas para buscar o lugar. Eles recebem o lugar, não seu nome, e-mail nem os dados da fazenda. O aplicativo nunca usa o GPS do celular. Você pode mudar o lugar ou desligar a previsão em Minha fazenda.",
+          "Relatórios de falhas: se o aplicativo fechar por um erro, o Google Firebase Crashlytics recebe dados técnicos da falha (que parte do aplicativo falhou, modelo do celular, versão do Android e do aplicativo) para que possamos corrigi-la. Nunca recebe o que você anotou no aplicativo.",
+          "Telefone de trabalhadores (opcional): se você escrever o número de um trabalhador, ele fica com os dados da sua fazenda e só é usado no seu celular para abrir o WhatsApp quando você enviar um recibo. Peça permissão antes de guardá-lo.",
         ],
       },
     ],
