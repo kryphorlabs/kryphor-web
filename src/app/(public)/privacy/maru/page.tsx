@@ -17,7 +17,7 @@ const versiones: Version[] = [
     idioma: "Español",
     ancla: "es",
     titulo: "Política de Privacidad",
-    actualizado: "Última actualización: noviembre de 2026",
+    actualizado: "Última actualización: diciembre de 2026",
     secciones: [
       {
         titulo: "1. Quiénes somos",
@@ -28,7 +28,7 @@ const versiones: Version[] = [
       {
         titulo: "2. Qué datos guarda la app",
         parrafos: [
-          "Maru no pide crear una cuenta y no te pide tu nombre, correo, teléfono ni ningún otro dato personal.",
+          "Maru no obliga a crear una cuenta y no te pide tu nombre, correo, teléfono ni ningún otro dato personal. Conectar una cuenta de Google es opcional (punto 4e).",
           "La app guarda únicamente en tu celular:",
         ],
         lista: [
@@ -41,7 +41,7 @@ const versiones: Version[] = [
       {
         titulo: "3. Dónde se guardan",
         parrafos: [
-          "Toda esta información se queda en tu celular y no se envía a nuestros servidores. Nosotros no la vemos ni la recibimos. Las únicas excepciones son el ajedrez en línea y la tabla mundial, solo si los usas (puntos 4 y 4b).",
+          "Toda esta información se queda en tu celular y no se envía a nuestros servidores. Nosotros no la vemos ni la recibimos. Las únicas excepciones son el ajedrez en línea, la tabla mundial, el chat de la ventana y la copia con tu cuenta de Google, solo si los usas (puntos 4 a 4e).",
           "La voz que lee las instrucciones es la del propio celular, y la música viene dentro de la app: ninguna de las dos usa internet ni envía datos.",
           "Si tienes activada la copia de seguridad de Google en tu celular, Android puede guardar una copia de tu progreso en tu propia cuenta de Google, para recuperarlo si cambias de celular. Esa copia la maneja Android; nosotros no la vemos.",
         ],
@@ -64,6 +64,29 @@ const versiones: Version[] = [
         ],
       },
       {
+        titulo: "4c. Tabla del mes",
+        parrafos: [
+          "Desde la versión 1.9 la tabla mundial empieza de cero cada mes. De cada mes se guardan los mismos datos del punto 4b (nombre de pila, puntos de ese mes, gema y nivel por juego) para poder ver cómo quedó. Si sales de la tabla, se borran también los meses anteriores.",
+        ],
+      },
+      {
+        titulo: "4d. Chat de la ventana (solo si lo activas)",
+        parrafos: [
+          "En el jardín hay un chat privado opcional para conversar con alguien que conoces en persona. No es una red social: no hay buscador ni lista de personas. Cada celular recibe un código de 8 números, y el chat solo se abre cuando las dos personas escriben el código de la otra.",
+          "Los mensajes son solo de texto (sin fotos ni audios) y van cifrados de extremo a extremo: se cifran en tu celular con una llave que nunca sale de él, y solo el celular de la otra persona puede leerlos. En Firebase (de Google) se guarda únicamente el texto cifrado, tu código, una llave pública y a quién agregaste. Nosotros no podemos leer los mensajes.",
+          "Puedes bloquear o quitar a una persona, borrar una conversación (se borra para las dos) y borrar tu chat y tu código cuando quieras, desde la misma ventana. Si denuncias a alguien, se nos envían los últimos mensajes que esa persona te escribió (los descifra tu celular, con tu permiso) solo para revisar el caso; luego se borran.",
+          "Reglas: úsalo solo con personas que conoces en persona y nunca envíes dinero ni datos de tu banco. Si alguien te incomoda, bloquéalo y denúncialo, o escríbenos a " + CORREO + ".",
+        ],
+      },
+      {
+        titulo: "4e. Cuenta de Google y copia de tu progreso (opcional)",
+        parrafos: [
+          "En Ajustes puedes conectar tu cuenta de Google para guardar una copia de tu progreso (rubíes, planta, jardín, niveles, días sin faltar y tu lugar en la tabla) y recuperarla si cambias de celular. Es opcional.",
+          "Al conectarla, Google nos comparte tu nombre, tu correo y un identificador de tu cuenta. Tu nombre y correo solo se muestran en tu propio celular; no aparecen en la tabla ni en el chat. La copia de tu progreso se guarda en Firebase y solo tú puedes leerla.",
+          "Puedes borrar tu cuenta y todos tus datos de internet (copia, tabla y chat) en Ajustes → Guardar mi progreso → Borrar mi cuenta y mis datos de internet. También puedes pedirlo escribiendo a " + CORREO + ".",
+        ],
+      },
+      {
         titulo: "5. Publicidad (Google AdMob)",
         parrafos: [
           "Maru es gratis y muestra un anuncio pequeño en la parte de abajo, proporcionado por Google AdMob. También puedes ver un video para ganar rubíes, siempre y solo si tú lo eliges. Si compras \"Maru sin anuncios\", la franja de anuncios desaparece.",
@@ -74,7 +97,7 @@ const versiones: Version[] = [
       {
         titulo: "6. Permisos",
         lista: [
-          "Internet: para mostrar los anuncios y, solo si juegas ajedrez en línea, para enviar y recibir las jugadas.",
+          "Internet: para mostrar los anuncios y, solo si los usas, para el ajedrez en línea, la tabla mundial, el chat de la ventana y la copia de tu progreso.",
           "Vibración: para dar una respuesta suave al tocar.",
           "Mantener la pantalla encendida mientras la app está abierta (no requiere permisos especiales).",
           "Notificaciones: solo si las permites. Se usan para el recordatorio diario (si lo activas) y para un aviso amable si pasan 3 días sin jugar. Se programan en tu celular; no se envía nada por internet.",
@@ -85,6 +108,7 @@ const versiones: Version[] = [
         titulo: "7. Cómo borrar tus datos",
         parrafos: [
           "Como tu progreso está solo en tu celular, puedes borrarlo cuando quieras desinstalando la app o borrando sus datos desde los ajustes del celular (Aplicaciones → Maru → Almacenamiento → Borrar datos).",
+          "Lo que está en internet (tabla, chat y copia con Google) lo puedes borrar dentro de la app (puntos 4b, 4d y 4e) o pidiéndolo a " + CORREO + ": lo borramos en un plazo máximo de 15 días hábiles.",
         ],
       },
       {
@@ -106,7 +130,7 @@ const versiones: Version[] = [
     idioma: "English",
     ancla: "en",
     titulo: "Privacy Policy",
-    actualizado: "Last updated: November 2026",
+    actualizado: "Last updated: December 2026",
     secciones: [
       {
         titulo: "1. Who we are",
@@ -117,7 +141,7 @@ const versiones: Version[] = [
       {
         titulo: "2. What the app stores",
         parrafos: [
-          "Maru does not ask you to create an account and does not ask for your name, email, phone number or any other personal information.",
+          "Maru does not require an account and does not ask for your name, email, phone number or any other personal information. Connecting a Google account is optional (section 4e).",
           "The app stores only on your phone:",
         ],
         lista: [
@@ -130,7 +154,7 @@ const versiones: Version[] = [
       {
         titulo: "3. Where it is stored",
         parrafos: [
-          "All of this stays on your phone and is not sent to our servers. We do not see or receive it. The only exceptions are online chess and the world ranking, only if you use them (sections 4 and 4b).",
+          "All of this stays on your phone and is not sent to our servers. We do not see or receive it. The only exceptions are online chess, the world ranking, the window chat and the Google account backup, only if you use them (sections 4 to 4e).",
           "If Google backup is turned on on your phone, Android may keep a copy of your progress in your own Google account, so you can recover it if you change phones. Android handles that copy; we never see it.",
           "The voice that reads the instructions is your phone's own voice, and the music is included in the app: neither uses the internet or sends data.",
         ],
@@ -153,6 +177,29 @@ const versiones: Version[] = [
         ],
       },
       {
+        titulo: "4c. Monthly leaderboard",
+        parrafos: [
+          "Since version 1.9 the world ranking starts from zero every month. For each month we keep the same data as in section 4b (first name, points for that month, gem and level per game) so you can see the results. If you leave the ranking, past months are deleted too.",
+        ],
+      },
+      {
+        titulo: "4d. Window chat (only if you turn it on)",
+        parrafos: [
+          "In the garden there is an optional private chat to talk with someone you know in person. It is not a social network: there is no search and no list of people. Each phone gets an 8-digit code, and the chat opens only when both people enter each other's code.",
+          "Messages are text only (no photos or audio) and are end-to-end encrypted: they are encrypted on your phone with a key that never leaves it, and only the other person's phone can read them. Firebase (by Google) only stores the encrypted text, your code, a public key and whom you added. We cannot read the messages.",
+          "You can block or remove a person, delete a conversation (it is deleted for both) and delete your chat and code at any time from the same window. If you report someone, the last messages that person sent you are sent to us (decrypted by your phone, with your permission) only to review the case; then they are deleted.",
+          "Rules: use it only with people you know in person and never send money or bank details. If someone makes you uncomfortable, block and report them, or write to " + CORREO + ".",
+        ],
+      },
+      {
+        titulo: "4e. Google account and progress backup (optional)",
+        parrafos: [
+          "In Settings you can connect your Google account to save a copy of your progress (rubies, plant, garden, levels, days in a row and your ranking spot) and restore it if you change phones. It is optional.",
+          "When you connect it, Google shares your name, email and an account identifier with us. Your name and email are only shown on your own phone; they do not appear in the ranking or the chat. Your progress copy is stored in Firebase and only you can read it.",
+          "You can delete your account and all your online data (backup, ranking and chat) in Settings → Save my progress → Delete my account and online data. You can also request it by writing to " + CORREO + ".",
+        ],
+      },
+      {
         titulo: "5. Advertising (Google AdMob)",
         parrafos: [
           "Maru is free and shows a small ad at the bottom, provided by Google AdMob. You can also watch a video to earn rubies, only if you choose to. If you buy \"Maru without ads\", the ad strip goes away.",
@@ -163,7 +210,7 @@ const versiones: Version[] = [
       {
         titulo: "6. Permissions",
         lista: [
-          "Internet: to show ads and, only if you play chess online, to send and receive the moves.",
+          "Internet: to show ads and, only if you use them, for online chess, the world ranking, the window chat and your progress backup.",
           "Vibration: for gentle feedback when you tap.",
           "Keeping the screen on while the app is open (no special permission needed).",
           "Notifications: only if you allow them. They are used for the daily reminder (if you turn it on) and for a friendly note after 3 days without playing. They are scheduled on your phone; nothing is sent over the internet.",
@@ -174,6 +221,7 @@ const versiones: Version[] = [
         titulo: "7. How to delete your data",
         parrafos: [
           "Since your progress is only on your phone, you can delete it at any time by uninstalling the app or clearing its data in your phone settings (Apps → Maru → Storage → Clear data).",
+          "What is online (ranking, chat and Google backup) can be deleted inside the app (sections 4b, 4d and 4e) or by asking at " + CORREO + ": we delete it within 15 business days.",
         ],
       },
       {
@@ -195,7 +243,7 @@ const versiones: Version[] = [
     idioma: "Português",
     ancla: "pt",
     titulo: "Política de Privacidade",
-    actualizado: "Última atualização: novembro de 2026",
+    actualizado: "Última atualização: dezembro de 2026",
     secciones: [
       {
         titulo: "1. Quem somos",
@@ -206,7 +254,7 @@ const versiones: Version[] = [
       {
         titulo: "2. Quais dados o app guarda",
         parrafos: [
-          "Maru não pede para criar uma conta e não pede seu nome, e-mail, telefone ou qualquer outro dado pessoal.",
+          "Maru não exige criar uma conta e não pede seu nome, e-mail, telefone ou qualquer outro dado pessoal. Conectar uma conta Google é opcional (item 4e).",
           "O app guarda apenas no seu celular:",
         ],
         lista: [
@@ -219,7 +267,7 @@ const versiones: Version[] = [
       {
         titulo: "3. Onde ficam guardados",
         parrafos: [
-          "Tudo isso fica no seu celular e não é enviado aos nossos servidores. Nós não vemos nem recebemos essas informações. As únicas exceções são o xadrez on-line e o ranking mundial, só se você usar (itens 4 e 4b).",
+          "Tudo isso fica no seu celular e não é enviado aos nossos servidores. Nós não vemos nem recebemos essas informações. As únicas exceções são o xadrez on-line, o ranking mundial, o chat da janela e a cópia com a conta Google, só se você usar (itens 4 a 4e).",
           "Se o backup do Google estiver ativado no seu celular, o Android pode guardar uma cópia do seu progresso na sua própria conta Google, para você recuperar se trocar de celular. Essa cópia é do Android; nós não a vemos.",
           "A voz que lê as instruções é a do próprio celular, e a música vem dentro do app: nenhuma das duas usa internet nem envia dados.",
         ],
@@ -242,6 +290,29 @@ const versiones: Version[] = [
         ],
       },
       {
+        titulo: "4c. Ranking do mês",
+        parrafos: [
+          "Desde a versão 1.9 o ranking mundial começa do zero todo mês. De cada mês guardamos os mesmos dados do item 4b (nome, pontos daquele mês, gema e nível por jogo) para que você veja como ficou. Se você sair do ranking, os meses anteriores também são apagados.",
+        ],
+      },
+      {
+        titulo: "4d. Chat da janela (só se você ativar)",
+        parrafos: [
+          "No jardim há um chat privado opcional para conversar com alguém que você conhece pessoalmente. Não é uma rede social: não há busca nem lista de pessoas. Cada celular recebe um código de 8 números, e o chat só abre quando as duas pessoas digitam o código uma da outra.",
+          "As mensagens são só de texto (sem fotos nem áudios) e têm criptografia de ponta a ponta: são cifradas no seu celular com uma chave que nunca sai dele, e só o celular da outra pessoa pode lê-las. No Firebase (do Google) fica guardado apenas o texto cifrado, seu código, uma chave pública e quem você adicionou. Nós não podemos ler as mensagens.",
+          "Você pode bloquear ou remover uma pessoa, apagar uma conversa (apaga para as duas) e apagar seu chat e seu código quando quiser, na mesma janela. Se você denunciar alguém, as últimas mensagens que essa pessoa enviou são enviadas a nós (decifradas pelo seu celular, com sua permissão) só para analisar o caso; depois são apagadas.",
+          "Regras: use só com pessoas que você conhece pessoalmente e nunca envie dinheiro nem dados do banco. Se alguém incomodar, bloqueie e denuncie, ou escreva para " + CORREO + ".",
+        ],
+      },
+      {
+        titulo: "4e. Conta Google e cópia do seu progresso (opcional)",
+        parrafos: [
+          "Em Ajustes você pode conectar sua conta Google para guardar uma cópia do seu progresso (rubis, planta, jardim, níveis, dias seguidos e seu lugar no ranking) e recuperá-la se trocar de celular. É opcional.",
+          "Ao conectar, o Google compartilha conosco seu nome, seu e-mail e um identificador da conta. Seu nome e e-mail só aparecem no seu próprio celular; não aparecem no ranking nem no chat. A cópia do progresso fica no Firebase e só você pode lê-la.",
+          "Você pode apagar sua conta e todos os seus dados da internet (cópia, ranking e chat) em Ajustes → Salvar meu progresso → Apagar minha conta e meus dados da internet. Também pode pedir escrevendo para " + CORREO + ".",
+        ],
+      },
+      {
         titulo: "5. Publicidade (Google AdMob)",
         parrafos: [
           "Maru é grátis e mostra um anúncio pequeno na parte de baixo, fornecido pelo Google AdMob. Você também pode assistir a um vídeo para ganhar rubis, sempre e só se escolher. Se você comprar o \"Maru sem anúncios\", a faixa de anúncios desaparece.",
@@ -252,7 +323,7 @@ const versiones: Version[] = [
       {
         titulo: "6. Permissões",
         lista: [
-          "Internet: para mostrar os anúncios e, só se você jogar xadrez on-line, para enviar e receber as jogadas.",
+          "Internet: para mostrar os anúncios e, só se você usar, para o xadrez on-line, o ranking mundial, o chat da janela e a cópia do seu progresso.",
           "Vibração: para dar uma resposta suave ao tocar.",
           "Manter a tela ligada enquanto o app está aberto (não exige permissões especiais).",
           "Notificações: só se você permitir. São usadas para o lembrete diário (se você ativar) e para um aviso gentil após 3 dias sem jogar. São programadas no seu celular; nada é enviado pela internet.",
@@ -263,6 +334,7 @@ const versiones: Version[] = [
         titulo: "7. Como apagar seus dados",
         parrafos: [
           "Como seu progresso fica só no celular, você pode apagá-lo quando quiser desinstalando o app ou limpando os dados dele nos ajustes do celular (Apps → Maru → Armazenamento → Limpar dados).",
+          "O que está na internet (ranking, chat e cópia com o Google) pode ser apagado dentro do app (itens 4b, 4d e 4e) ou pedindo para " + CORREO + ": apagamos em até 15 dias úteis.",
         ],
       },
       {
