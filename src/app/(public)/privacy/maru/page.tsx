@@ -73,7 +73,7 @@ const versiones: Version[] = [
         titulo: "4d. Chat de la ventana (solo si lo activas)",
         parrafos: [
           "En el jardín hay un chat privado opcional para conversar con alguien que conoces en persona. No es una red social: no hay buscador ni lista de personas. Cada celular recibe un código de 8 números, y el chat solo se abre cuando las dos personas escriben el código de la otra.",
-          "Los mensajes son solo de texto (sin fotos ni audios) y van cifrados de extremo a extremo: se cifran en tu celular con una llave que nunca sale de él, y solo el celular de la otra persona puede leerlos. En Firebase (de Google) se guarda únicamente el texto cifrado, tu código, una llave pública y a quién agregaste. Nosotros no podemos leer los mensajes.",
+          "Los mensajes son solo de texto (sin fotos ni audios) y van cifrados de extremo a extremo: se cifran en tu celular con una llave que nunca sale de él, y solo el celular de la otra persona puede leerlos. En Firebase (de Google) se guarda únicamente el texto cifrado, tu código, una llave pública, a quién agregaste y la hora en que estuviste en el chat por última vez (solo la ven tus contactos, como un punto verde, amarillo o rojo). Nosotros no podemos leer los mensajes.",
           "Puedes bloquear o quitar a una persona, borrar una conversación (se borra para las dos) y borrar tu chat y tu código cuando quieras, desde la misma ventana. Si denuncias a alguien, se nos envían los últimos mensajes que esa persona te escribió (los descifra tu celular, con tu permiso) solo para revisar el caso; luego se borran.",
           "Reglas: úsalo solo con personas que conoces en persona y nunca envíes dinero ni datos de tu banco. Si alguien te incomoda, bloquéalo y denúncialo, o escríbenos a " + CORREO + ".",
         ],
@@ -186,7 +186,7 @@ const versiones: Version[] = [
         titulo: "4d. Window chat (only if you turn it on)",
         parrafos: [
           "In the garden there is an optional private chat to talk with someone you know in person. It is not a social network: there is no search and no list of people. Each phone gets an 8-digit code, and the chat opens only when both people enter each other's code.",
-          "Messages are text only (no photos or audio) and are end-to-end encrypted: they are encrypted on your phone with a key that never leaves it, and only the other person's phone can read them. Firebase (by Google) only stores the encrypted text, your code, a public key and whom you added. We cannot read the messages.",
+          "Messages are text only (no photos or audio) and are end-to-end encrypted: they are encrypted on your phone with a key that never leaves it, and only the other person's phone can read them. Firebase (by Google) only stores the encrypted text, your code, a public key, whom you added and when you were last in the chat (only your contacts see it, as a green, yellow or red dot). We cannot read the messages.",
           "You can block or remove a person, delete a conversation (it is deleted for both) and delete your chat and code at any time from the same window. If you report someone, the last messages that person sent you are sent to us (decrypted by your phone, with your permission) only to review the case; then they are deleted.",
           "Rules: use it only with people you know in person and never send money or bank details. If someone makes you uncomfortable, block and report them, or write to " + CORREO + ".",
         ],
@@ -299,7 +299,7 @@ const versiones: Version[] = [
         titulo: "4d. Chat da janela (só se você ativar)",
         parrafos: [
           "No jardim há um chat privado opcional para conversar com alguém que você conhece pessoalmente. Não é uma rede social: não há busca nem lista de pessoas. Cada celular recebe um código de 8 números, e o chat só abre quando as duas pessoas digitam o código uma da outra.",
-          "As mensagens são só de texto (sem fotos nem áudios) e têm criptografia de ponta a ponta: são cifradas no seu celular com uma chave que nunca sai dele, e só o celular da outra pessoa pode lê-las. No Firebase (do Google) fica guardado apenas o texto cifrado, seu código, uma chave pública e quem você adicionou. Nós não podemos ler as mensagens.",
+          "As mensagens são só de texto (sem fotos nem áudios) e têm criptografia de ponta a ponta: são cifradas no seu celular com uma chave que nunca sai dele, e só o celular da outra pessoa pode lê-las. No Firebase (do Google) fica guardado apenas o texto cifrado, seu código, uma chave pública, quem você adicionou e a hora em que você esteve no chat pela última vez (só seus contatos veem, como um ponto verde, amarelo ou vermelho). Nós não podemos ler as mensagens.",
           "Você pode bloquear ou remover uma pessoa, apagar uma conversa (apaga para as duas) e apagar seu chat e seu código quando quiser, na mesma janela. Se você denunciar alguém, as últimas mensagens que essa pessoa enviou são enviadas a nós (decifradas pelo seu celular, com sua permissão) só para analisar o caso; depois são apagadas.",
           "Regras: use só com pessoas que você conhece pessoalmente e nunca envie dinheiro nem dados do banco. Se alguém incomodar, bloqueie e denuncie, ou escreva para " + CORREO + ".",
         ],
