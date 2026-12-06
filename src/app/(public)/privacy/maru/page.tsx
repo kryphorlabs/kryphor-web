@@ -41,7 +41,7 @@ const versiones: Version[] = [
       {
         titulo: "3. Dónde se guardan",
         parrafos: [
-          "Toda esta información se queda en tu celular y no se envía a nuestros servidores. Nosotros no la vemos ni la recibimos. Las únicas excepciones son el ajedrez en línea, la tabla mundial, el chat de la ventana y la copia con tu cuenta de Google, solo si los usas (puntos 4 a 4e).",
+          "Toda esta información se queda en tu celular y no se envía a nuestros servidores. Nosotros no la vemos ni la recibimos. Las únicas excepciones son el ajedrez en línea, la tabla mundial (de la que puedes salir), el chat de la ventana y la copia con tu cuenta de Google (puntos 4 a 4e).",
           "La voz que lee las instrucciones es la del propio celular, y la música viene dentro de la app: ninguna de las dos usa internet ni envía datos.",
           "Si tienes activada la copia de seguridad de Google en tu celular, Android puede guardar una copia de tu progreso en tu propia cuenta de Google, para recuperarlo si cambias de celular. Esa copia la maneja Android; nosotros no la vemos.",
         ],
@@ -56,9 +56,9 @@ const versiones: Version[] = [
         ],
       },
       {
-        titulo: "4b. Tabla mundial (solo si entras)",
+        titulo: "4b. Tabla mundial",
         parrafos: [
-          "La tabla mundial es opcional. Si decides entrar, en ella se guardan y se muestran a otras personas: tu nombre de pila (el que escribas, sin apellidos), tus puntos (en total y por juego) y tu gema. Nada más: ni tu correo, ni tu teléfono, ni dónde vives.",
+          "Desde la versión 2.2, al empezar a jugar entras solo a la tabla mundial con el nombre que escribiste en la bienvenida (solo el nombre de pila, sin apellidos). En ella se guardan y se muestran a otras personas: ese nombre, tus puntos (en total y por juego), tu gema, tu nivel y la bandera del país configurado en tu celular. Nada más: ni tu correo, ni tu teléfono, ni tu ciudad, ni a qué horas juegas. Nadie puede escribirte desde la tabla.",
           "Para reconocerte se usa el mismo identificador anónimo de Firebase del punto 4 (un número al azar). Los datos se guardan en Firebase, de Google, viajan cifrados y no se usan para publicidad ni se venden.",
           "Puedes salir de la tabla cuando quieras desde la misma pantalla: tu nombre y tus puntos se borran de inmediato. También puedes pedirnos que los borremos escribiendo a " + CORREO + ".",
         ],
@@ -73,7 +73,7 @@ const versiones: Version[] = [
         titulo: "4d. Chat de la ventana (solo si lo activas)",
         parrafos: [
           "En el jardín hay un chat privado opcional para conversar con alguien que conoces en persona. No es una red social: no hay buscador ni lista de personas. Cada celular recibe un código de 8 números, y el chat solo se abre cuando las dos personas escriben el código de la otra.",
-          "Los mensajes son solo de texto (sin fotos ni audios) y van cifrados de extremo a extremo: se cifran en tu celular con una llave que nunca sale de él, y solo el celular de la otra persona puede leerlos. En Firebase (de Google) se guarda únicamente el texto cifrado, tu código, una llave pública, a quién agregaste y la hora en que estuviste en el chat por última vez (solo la ven tus contactos, como un punto verde, amarillo o rojo). Nosotros no podemos leer los mensajes.",
+          "Los mensajes son solo de texto (sin fotos ni audios) y van cifrados de extremo a extremo: se cifran en tu celular con una llave que nunca sale de él, y solo el celular de la otra persona puede leerlos. En Firebase (de Google) se guarda únicamente el texto cifrado, tu código, una llave pública, a quién agregaste si estás en los chats, jugando en Maru o fuera, y la hora de la última vez (solo la ven tus contactos, como un punto verde, naranja o rojo). Nosotros no podemos leer los mensajes.",
           "Puedes bloquear o quitar a una persona, borrar una conversación (se borra para las dos) y borrar tu chat y tu código cuando quieras, desde la misma ventana. Si denuncias a alguien, se nos envían los últimos mensajes que esa persona te escribió (los descifra tu celular, con tu permiso) solo para revisar el caso; luego se borran.",
           "Reglas: úsalo solo con personas que conoces en persona y nunca envíes dinero ni datos de tu banco. Si alguien te incomoda, bloquéalo y denúncialo, o escríbenos a " + CORREO + ".",
         ],
@@ -154,7 +154,7 @@ const versiones: Version[] = [
       {
         titulo: "3. Where it is stored",
         parrafos: [
-          "All of this stays on your phone and is not sent to our servers. We do not see or receive it. The only exceptions are online chess, the world ranking, the window chat and the Google account backup, only if you use them (sections 4 to 4e).",
+          "All of this stays on your phone and is not sent to our servers. We do not see or receive it. The only exceptions are online chess, the world ranking (which you can leave), the window chat and the Google account backup (sections 4 to 4e).",
           "If Google backup is turned on on your phone, Android may keep a copy of your progress in your own Google account, so you can recover it if you change phones. Android handles that copy; we never see it.",
           "The voice that reads the instructions is your phone's own voice, and the music is included in the app: neither uses the internet or sends data.",
         ],
@@ -169,9 +169,9 @@ const versiones: Version[] = [
         ],
       },
       {
-        titulo: "4b. World ranking (only if you join)",
+        titulo: "4b. World ranking",
         parrafos: [
-          "The world ranking is optional. If you choose to join, it stores and shows other people: your first name (the one you type, no last names), your points (total and per game) and your gem. Nothing else: not your email, phone or where you live.",
+          "Since version 2.2, when you start playing you join the world ranking automatically with the name you typed in the welcome screen (first name only, no last names). It stores and shows other people: that name, your points (total and per game), your gem, your level and the flag of the country set on your phone. Nothing else: not your email, phone, city or the times you play. Nobody can message you from the ranking.",
           "To recognize you, the same anonymous Firebase identifier from section 4 is used (a random number). The data is stored in Google's Firebase, travels encrypted, and is never used for advertising or sold.",
           "You can leave the ranking at any time from the same screen: your name and points are deleted right away. You can also ask us to delete them by writing to " + CORREO + ".",
         ],
@@ -186,7 +186,7 @@ const versiones: Version[] = [
         titulo: "4d. Window chat (only if you turn it on)",
         parrafos: [
           "In the garden there is an optional private chat to talk with someone you know in person. It is not a social network: there is no search and no list of people. Each phone gets an 8-digit code, and the chat opens only when both people enter each other's code.",
-          "Messages are text only (no photos or audio) and are end-to-end encrypted: they are encrypted on your phone with a key that never leaves it, and only the other person's phone can read them. Firebase (by Google) only stores the encrypted text, your code, a public key, whom you added and when you were last in the chat (only your contacts see it, as a green, yellow or red dot). We cannot read the messages.",
+          "Messages are text only (no photos or audio) and are end-to-end encrypted: they are encrypted on your phone with a key that never leaves it, and only the other person's phone can read them. Firebase (by Google) only stores the encrypted text, your code, a public key, whom you added whether you are in the chats, playing in Maru or away, and the time of the last time (only your contacts see it, as a green, orange or red dot). We cannot read the messages.",
           "You can block or remove a person, delete a conversation (it is deleted for both) and delete your chat and code at any time from the same window. If you report someone, the last messages that person sent you are sent to us (decrypted by your phone, with your permission) only to review the case; then they are deleted.",
           "Rules: use it only with people you know in person and never send money or bank details. If someone makes you uncomfortable, block and report them, or write to " + CORREO + ".",
         ],
@@ -267,7 +267,7 @@ const versiones: Version[] = [
       {
         titulo: "3. Onde ficam guardados",
         parrafos: [
-          "Tudo isso fica no seu celular e não é enviado aos nossos servidores. Nós não vemos nem recebemos essas informações. As únicas exceções são o xadrez on-line, o ranking mundial, o chat da janela e a cópia com a conta Google, só se você usar (itens 4 a 4e).",
+          "Tudo isso fica no seu celular e não é enviado aos nossos servidores. Nós não vemos nem recebemos essas informações. As únicas exceções são o xadrez on-line, o ranking mundial (do qual você pode sair), o chat da janela e a cópia com a conta Google (itens 4 a 4e).",
           "Se o backup do Google estiver ativado no seu celular, o Android pode guardar uma cópia do seu progresso na sua própria conta Google, para você recuperar se trocar de celular. Essa cópia é do Android; nós não a vemos.",
           "A voz que lê as instruções é a do próprio celular, e a música vem dentro do app: nenhuma das duas usa internet nem envia dados.",
         ],
@@ -282,9 +282,9 @@ const versiones: Version[] = [
         ],
       },
       {
-        titulo: "4b. Ranking mundial (só se você entrar)",
+        titulo: "4b. Ranking mundial",
         parrafos: [
-          "O ranking mundial é opcional. Se você decidir entrar, ele guarda e mostra a outras pessoas: seu primeiro nome (o que você escrever, sem sobrenomes), seus pontos (no total e por jogo) e sua gema. Nada mais: nem seu e-mail, nem seu telefone, nem onde você mora.",
+          "Desde a versão 2.2, ao começar a jogar você entra automaticamente no ranking mundial com o nome que escreveu nas boas-vindas (só o primeiro nome, sem sobrenomes). Ele guarda e mostra a outras pessoas: esse nome, seus pontos (no total e por jogo), sua gema, seu nível e a bandeira do país configurado no seu celular. Nada mais: nem seu e-mail, nem seu telefone, nem sua cidade, nem a que horas você joga. Ninguém pode escrever para você pelo ranking.",
           "Para reconhecer você, usa-se o mesmo identificador anônimo do Firebase do item 4 (um número aleatório). Os dados ficam no Firebase, do Google, viajam criptografados e não são usados para publicidade nem vendidos.",
           "Você pode sair do ranking quando quiser, na mesma tela: seu nome e seus pontos são apagados na hora. Também pode nos pedir que os apaguemos escrevendo para " + CORREO + ".",
         ],
@@ -299,7 +299,7 @@ const versiones: Version[] = [
         titulo: "4d. Chat da janela (só se você ativar)",
         parrafos: [
           "No jardim há um chat privado opcional para conversar com alguém que você conhece pessoalmente. Não é uma rede social: não há busca nem lista de pessoas. Cada celular recebe um código de 8 números, e o chat só abre quando as duas pessoas digitam o código uma da outra.",
-          "As mensagens são só de texto (sem fotos nem áudios) e têm criptografia de ponta a ponta: são cifradas no seu celular com uma chave que nunca sai dele, e só o celular da outra pessoa pode lê-las. No Firebase (do Google) fica guardado apenas o texto cifrado, seu código, uma chave pública, quem você adicionou e a hora em que você esteve no chat pela última vez (só seus contatos veem, como um ponto verde, amarelo ou vermelho). Nós não podemos ler as mensagens.",
+          "As mensagens são só de texto (sem fotos nem áudios) e têm criptografia de ponta a ponta: são cifradas no seu celular com uma chave que nunca sai dele, e só o celular da outra pessoa pode lê-las. No Firebase (do Google) fica guardado apenas o texto cifrado, seu código, uma chave pública, quem você adicionou se você está nos chats, jogando na Maru ou fora, e a hora da última vez (só seus contatos veem, como um ponto verde, laranja ou vermelho). Nós não podemos ler as mensagens.",
           "Você pode bloquear ou remover uma pessoa, apagar uma conversa (apaga para as duas) e apagar seu chat e seu código quando quiser, na mesma janela. Se você denunciar alguém, as últimas mensagens que essa pessoa enviou são enviadas a nós (decifradas pelo seu celular, com sua permissão) só para analisar o caso; depois são apagadas.",
           "Regras: use só com pessoas que você conhece pessoalmente e nunca envie dinheiro nem dados do banco. Se alguém incomodar, bloqueie e denuncie, ou escreva para " + CORREO + ".",
         ],
