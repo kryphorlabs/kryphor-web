@@ -2,7 +2,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Check, BookOpen } from "lucide-react";
 import { MarcaGestiones } from "@/components/gestiones/Logo";
-import { GESTIONES_URL } from "@/data/gestiones";
+import { GESTIONES_URL, GESTIONES_VISIBLE } from "@/data/gestiones";
 
 const curva = [0.16, 1, 0.3, 1] as const;
 
@@ -95,8 +95,8 @@ export default function GrupoEmpresasSection() {
       <div className="kl-container">
         <p className="font-inter font-medium text-sm text-center mb-8 text-slate-500">Elige con quién hablar</p>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-6xl mx-auto">
-          {empresas.map((e, i) => (
+        <div className={`grid grid-cols-1 gap-6 mx-auto ${GESTIONES_VISIBLE ? "lg:grid-cols-2 max-w-6xl" : "max-w-3xl"}`}>
+          {empresas.filter((e) => GESTIONES_VISIBLE || e.href !== GESTIONES_URL).map((e, i) => (
             <motion.a
               key={e.nombre}
               href={e.href}

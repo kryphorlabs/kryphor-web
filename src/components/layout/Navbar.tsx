@@ -2,13 +2,13 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
-import { GESTIONES_URL } from "@/data/gestiones";
+import { GESTIONES_URL, GESTIONES_VISIBLE } from "@/data/gestiones";
 
 const links = [
   { label: "Inicio", href: "/" },
   { label: "Labs", href: "/labs" },
   { label: "Apps", href: "/apps" },
-  { label: "Gestiones", href: GESTIONES_URL },
+  ...(GESTIONES_VISIBLE ? [{ label: "Gestiones", href: GESTIONES_URL }] : []),
   { label: "Nosotros", href: "/about" },
 ];
 

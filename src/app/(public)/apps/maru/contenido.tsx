@@ -11,19 +11,18 @@ const CREMA = "linear-gradient(160deg, #FFF6EC 0%, #FDEFE6 55%, #F9D5E0 100%)";
 const curva = [0.16, 1, 0.3, 1] as const;
 
 const caracteristicas = [
-  { icono: Brain, titulo: "13 juegos para la mente", texto: "Parejas, sopa de letras, cálculo, melodías, diferencias, sombras, rompecabezas, carritos y más." },
+  { icono: Brain, titulo: "Más de 20 juegos", texto: "Stop Maru, sopa de letras, ordena las letras, pequeñas cuentas, sudoku, parejas, flores mágicas, solitario, ajedrez y más." },
   { icono: Sprout, titulo: "Tu ejercicio de cada día", texto: "Tres juegos cortos, unos 10 minutos, y una planta que crece contigo hasta florecer." },
   { icono: Type, titulo: "Letra grande y sin prisa", texto: "Botones amplios, colores claros y nada de relojes que presionen." },
   { icono: Smile, titulo: "Nunca pierdes", texto: "Cada partida termina con una felicitación y la dificultad se ajusta a tu ritmo." },
   { icono: Globe, titulo: "13 idiomas", texto: "Español, inglés, portugués, francés, alemán, italiano, japonés, chino y más." },
-  { icono: Gem, titulo: "Gratis y sin cuentas", texto: "Tu progreso se guarda solo en tu celular. Nada de registros ni contraseñas." },
+  { icono: Gem, titulo: "Gratis y sin registros", texto: "Sin contraseñas. Si quieres, guardas tu progreso con tu cuenta de Google para no perderlo al cambiar de celular." },
 ];
 
 const capturas = [
   { src: "/promo/maru/inicio.png", texto: "Tu ejercicio de hoy" },
   { src: "/promo/maru/parejas.png", texto: "Parejas" },
   { src: "/promo/maru/botellas.png", texto: "Botellas de colores" },
-  { src: "/promo/maru/carritos.png", texto: "Carritos" },
   { src: "/promo/maru/triangulos.png", texto: "Triángulos" },
   { src: "/promo/maru/planta.png", texto: "Tu planta" },
 ];
@@ -93,7 +92,7 @@ export default function ContenidoMaru() {
             </p>
             <BotonPlayStore />
             <p className="font-inter text-sm mt-6" style={{ color: "#6B5545" }}>
-              Gratis · 8 juegos · 13 idiomas · Letra grande
+              Gratis · Más de 20 juegos · 13 idiomas · Letra grande
             </p>
           </motion.div>
 
@@ -235,11 +234,11 @@ export default function ContenidoMaru() {
           Un ratito para la mente, cada día
         </h2>
         <p className="font-inter mb-8" style={{ color: "#6B5545" }}>
-          Gratis en Google Play.
+          Gratis en Google Play · Muy pronto en App Store.
         </p>
         <BotonPlayStore />
         <p className="font-inter text-sm mt-10" style={{ color: "#6B5545" }}>
-          Maru no pide cuentas y guarda tu progreso solo en tu celular.{" "}
+          Maru no pide registros: tu progreso se guarda en tu celular y, si quieres, con tu cuenta de Google.{" "}
           <Link href="/privacy/maru" className="underline" style={{ color: RUBI }}>
             Política de privacidad
           </Link>

@@ -12,6 +12,13 @@ export const GESTIONES_SUBDOMINIO_ACTIVO = true;
 // false mientras no este lista la camara de comercio: la pagina se ve pero google no la indexa.
 export const GESTIONES_PUBLICA = false;
 
+/**
+ * ¿Se muestra Kryphor Gestiones en la página principal (menú, pie, secciones del inicio)?
+ * Apagado mientras llega el registro en Cámara de Comercio: el sitio de Gestiones sigue
+ * existiendo, pero nadie llega a él desde kryphorlabs.com. Para mostrarlo: true.
+ */
+export const GESTIONES_VISIBLE = false;
+
 // Enlace a la pagina de gestiones desde el sitio del grupo.
 export const GESTIONES_URL = GESTIONES_SUBDOMINIO_ACTIVO ? GESTIONES_SITIO : "/gestiones";
 

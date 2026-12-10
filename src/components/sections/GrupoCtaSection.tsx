@@ -1,7 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { ArrowRight, MessageCircle } from "lucide-react";
-import { GESTIONES_URL } from "@/data/gestiones";
+import { GESTIONES_URL, GESTIONES_VISIBLE } from "@/data/gestiones";
 
 export default function GrupoCtaSection() {
   return (
@@ -26,7 +26,7 @@ export default function GrupoCtaSection() {
                 ¿En qué te podemos ayudar hoy?
               </h2>
               <p className="font-inter text-lg text-indigo-100/80 mt-5 max-w-lg" style={{ lineHeight: 1.65 }}>
-                Cuéntanos tu proyecto de software o tu trámite de seguridad social y te respondemos con un plan claro.
+                {GESTIONES_VISIBLE ? "Cuéntanos tu proyecto de software o tu trámite de seguridad social y te respondemos con un plan claro." : "Cuéntanos tu proyecto de software y te respondemos con un plan claro."}
               </p>
             </div>
             <div className="flex flex-col gap-3">
@@ -38,7 +38,7 @@ export default function GrupoCtaSection() {
                 </span>
                 <ArrowRight size={20} className="text-indigo-600 transition-transform group-hover:translate-x-1" />
               </a>
-              <a href={GESTIONES_URL}
+              {GESTIONES_VISIBLE && <a href={GESTIONES_URL}
                 className="group flex items-center justify-between gap-4 rounded-2xl px-6 py-5 transition-transform hover:-translate-y-0.5"
                 style={{ background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.18)" }}>
                 <span>
@@ -46,7 +46,7 @@ export default function GrupoCtaSection() {
                   <span className="block font-inter text-sm text-slate-300 mt-0.5">Habla con Kryphor Gestiones</span>
                 </span>
                 <MessageCircle size={20} className="text-emerald-400" />
-              </a>
+              </a>}
             </div>
           </div>
         </motion.div>

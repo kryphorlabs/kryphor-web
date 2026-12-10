@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
-import { MapPin, Clock, ShieldCheck, Code, Smartphone, BookOpen, Workflow, HeartPulse, PiggyBank, HardHat, ReceiptText } from "lucide-react";
+import { GESTIONES_VISIBLE } from "@/data/gestiones";
+import { MapPin, Clock, ShieldCheck, Code, Smartphone, BookOpen, Brain, Workflow, HeartPulse, PiggyBank, HardHat, ReceiptText } from "lucide-react";
 
 const curva = [0.16, 1, 0.3, 1] as const;
 const entrada = { initial: { opacity: 0, y: 20 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: true, margin: "-60px" } };
@@ -18,6 +19,7 @@ const especialidades = [
     items: [
       { icono: Code, texto: "Software a la medida para empresas" },
       { icono: BookOpen, texto: "Mi Devocionario: oración católica en 17 idiomas" },
+      { icono: Brain, texto: "Maru: juegos para la mente en 13 idiomas" },
       { icono: Smartphone, texto: "Aplicaciones web y móviles" },
       { icono: Workflow, texto: "Automatización de procesos" },
     ],
@@ -45,8 +47,9 @@ export default function GrupoValoresSection() {
               Cerca de la gente, serios con cada proceso.
             </h2>
             <p className="font-inter text-lg text-slate-600 mt-6" style={{ lineHeight: 1.7 }}>
-              Atendemos en línea a empresas, independientes y familias de toda Colombia con el mismo
-              cuidado, sea un trámite de afiliación o una plataforma de software.
+              {GESTIONES_VISIBLE
+                ? "Atendemos en línea a empresas, independientes y familias de toda Colombia con el mismo cuidado, sea un trámite de afiliación o una plataforma de software."
+                : "Atendemos en línea a empresas, emprendedores y familias de toda Colombia con el mismo cuidado, del primer mensaje a la aplicación publicada."}
             </p>
           </motion.div>
 
@@ -73,10 +76,10 @@ export default function GrupoValoresSection() {
           <motion.h2 {...entrada} transition={{ duration: 0.6, ease: curva }}
             className="font-inter font-semibold tracking-[-0.03em] text-slate-900 text-center mb-14"
             style={{ fontSize: "clamp(28px, 3.6vw, 44px)", lineHeight: 1.1 }}>
-            Dos especialidades, un mismo estándar
+            {GESTIONES_VISIBLE ? "Dos especialidades, un mismo estándar" : "Lo que hacemos"}
           </motion.h2>
-          <div className="grid md:grid-cols-2 gap-6">
-            {especialidades.map((e, i) => (
+          <div className={`grid gap-6 ${GESTIONES_VISIBLE ? "md:grid-cols-2" : "max-w-2xl mx-auto"}`}>
+            {especialidades.filter((e) => GESTIONES_VISIBLE || e.nombre !== "Kryphor Gestiones").map((e, i) => (
               <motion.div key={e.nombre} {...entrada} transition={{ duration: 0.55, delay: i * 0.1, ease: curva }}
                 className="rounded-3xl p-8 sm:p-10" style={{ background: "#F8FAFC", border: "1px solid rgba(15,23,42,0.06)" }}>
                 <div className="flex items-center gap-3 mb-8">

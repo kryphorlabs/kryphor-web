@@ -23,6 +23,7 @@ const copy = {
     features:  "Características",
     download:  "Descargar APK",
     playStore: "Descargar en Google Play",
+    tiendas: "Por ahora en Google Play · Muy pronto en App Store",
     catLabel: {
       Espiritual:   "Espiritual",
       Conectividad: "Conectividad",
@@ -51,6 +52,7 @@ const copy = {
     features:  "Features",
     download:  "Download APK",
     playStore: "Get it on Google Play",
+    tiendas: "On Google Play for now · App Store coming soon",
     catLabel: {
       Espiritual:   "Spiritual",
       Conectividad: "Connectivity",
@@ -103,6 +105,10 @@ export default function AppsPage() {
           <p className="font-inter text-base sm:text-lg max-w-lg"
             style={{ color: "var(--fg-muted)" }}>
             {c.sub}
+          </p>
+          <p className="font-inter text-sm font-semibold mt-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full"
+            style={{ color: "var(--fg-muted)", border: "1px solid var(--border, rgba(15,23,42,0.12))" }}>
+            {c.tiendas}
           </p>
         </motion.div>
       </div>

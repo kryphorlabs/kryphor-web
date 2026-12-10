@@ -1,6 +1,7 @@
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { SITIO, DESCRIPCION } from "@/data/grupo";
+import { GESTIONES_VISIBLE } from "@/data/gestiones";
 
 const direccion = {
   "@type": "PostalAddress",
@@ -28,13 +29,13 @@ const organizacion = {
       description: "Estudio de desarrollo de software y soluciones digitales, creadores de Mi Devocionario.",
       address: direccion,
     },
-    {
+    ...(GESTIONES_VISIBLE ? [{
       "@type": "Organization",
       name: "Kryphor Gestiones",
       url: `${SITIO}/gestiones`,
       description: "Afiliaciones a ARL, EPS, caja de compensación y trámites de salud en 24 horas.",
       address: { ...direccion, addressLocality: "Circasia" },
-    },
+    }] : []),
   ],
 };
 

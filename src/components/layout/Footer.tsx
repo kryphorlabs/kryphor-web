@@ -1,5 +1,5 @@
 import { Mail, MapPin, ArrowUpRight } from "lucide-react";
-import { GESTIONES_URL } from "@/data/gestiones";
+import { GESTIONES_URL, GESTIONES_VISIBLE } from "@/data/gestiones";
 
 const columnas = [
   {
@@ -10,14 +10,14 @@ const columnas = [
       { label: "Aplicaciones", href: "/apps" },
     ],
   },
-  {
+  ...(GESTIONES_VISIBLE ? [{
     titulo: "Kryphor Gestiones",
     enlaces: [
       { label: "Afiliaciones EPS y ARL", href: GESTIONES_URL },
       { label: "Pensión y caja", href: GESTIONES_URL },
       { label: "Planilla de seguridad social", href: GESTIONES_URL },
     ],
-  },
+  }] : []),
   {
     titulo: "Grupo",
     enlaces: [
@@ -76,7 +76,7 @@ export default function Footer() {
         <div className="mt-16 pt-8 border-t flex flex-col sm:flex-row gap-3 justify-between"
           style={{ borderColor: "rgba(255,255,255,0.08)" }}>
           <p className="font-inter text-[13px] text-slate-500">© 2026 Grupo Kryphor. Todos los derechos reservados.</p>
-          <p className="font-inter text-[13px] text-slate-500">Kryphor Labs® · Kryphor Gestiones</p>
+          <p className="font-inter text-[13px] text-slate-500">{GESTIONES_VISIBLE ? "Kryphor Labs® · Kryphor Gestiones" : "Kryphor Labs®"}</p>
         </div>
       </div>
     </footer>

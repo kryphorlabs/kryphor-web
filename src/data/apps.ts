@@ -48,14 +48,14 @@ export const apps: App[] = [
     name: "Maru",
     tagline: "Juegos suaves para ejercitar la mente cada día",
     description:
-      "Ocho juegos tranquilos para mantener la mente activa: parejas, sopa de letras, cálculo suave, botellas de colores, triángulos, carritos y más. Letra grande, sin prisa, 13 idiomas y una planta que crece contigo.",
+      "Más de 20 juegos tranquilos para mantener la mente activa: Stop Maru, sopa de letras, pequeñas cuentas, sudoku, flores mágicas, solitario, ajedrez y más. Letra grande, sin prisa, 13 idiomas y una planta que crece contigo.",
     category: "Bienestar",
-    status: "proximamente",
+    status: "disponible",
     color: "#C8174F",
     icon: "💎",
     subsidiary: "Kryphor Labs",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.marumente.app",
     pagina: "/apps/maru",
-    features: ["8 juegos", "Letra grande", "13 idiomas", "Sin cuentas", "Gratis"],
+    features: ["Más de 20 juegos", "Letra grande", "13 idiomas", "Sin registros", "Gratis"],
   },
 ];
