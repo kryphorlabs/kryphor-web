@@ -3,6 +3,7 @@ import { Poppins, Inter } from "next/font/google";
 import Script from "next/script";
 import { AppProviders } from "@/lib/providers";
 import { SITIO, TITULO, DESCRIPCION } from "@/data/grupo";
+import { GESTIONES_VISIBLE } from "@/data/gestiones";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -27,13 +28,10 @@ export const metadata: Metadata = {
   keywords: [
     "Grupo Kryphor",
     "Kryphor Labs",
-    "Kryphor Gestiones",
-    "afiliación ARL",
-    "afiliación EPS",
-    "caja de compensación",
-    "trámites de salud",
+    ...(GESTIONES_VISIBLE ? ["Kryphor Gestiones", "afiliación ARL", "afiliación EPS", "caja de compensación", "trámites de salud"] : []),
     "desarrollo de software",
     "Mi Devocionario",
+    "Maru juegos para la mente",
     "Armenia",
     "Circasia",
     "Quindío",
