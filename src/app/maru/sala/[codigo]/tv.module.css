@@ -1,0 +1,92 @@
+/* Sala de Maru en un televisor: vino profundo, rubí y dorado. Se lee desde el sofá. */
+.pantalla {
+  --vino: #3e0a1f;
+  --vino-alto: #5a1030;
+  --rubi: #c8174f;
+  --rosa: #ffd3df;
+  --oro: #f5b400;
+  min-height: 100vh;
+  background:
+    radial-gradient(60% 50% at 85% 0%, rgba(232, 69, 122, 0.28), transparent 70%),
+    radial-gradient(50% 60% at 0% 100%, rgba(245, 180, 0, 0.12), transparent 70%),
+    var(--vino);
+  color: #fff;
+  font-family: var(--fuente-maru), system-ui, sans-serif;
+  padding: clamp(20px, 3vw, 56px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 3vh, 44px);
+}
+
+.cabeza { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.marca { display: inline-flex; align-items: center; gap: 12px; font-weight: 900; font-size: clamp(24px, 2.4vw, 40px); }
+.marca svg { width: clamp(30px, 3vw, 48px); height: auto; }
+.juego { font-weight: 800; font-size: clamp(18px, 1.8vw, 30px); color: var(--rosa); }
+
+.titulo { font-weight: 900; font-size: clamp(32px, 4.2vw, 76px); line-height: 1.05; margin: 0; letter-spacing: -0.01em; }
+.como { font-size: clamp(18px, 1.8vw, 32px); color: var(--rosa); margin: 0; max-width: 34ch; line-height: 1.35; }
+.como b { color: #fff; }
+.aviso { margin: auto; font-size: clamp(22px, 2.4vw, 40px); font-weight: 800; color: var(--rosa); text-align: center; }
+.otraSala { margin: 0 auto auto; color: #fff; font-weight: 800; font-size: 22px; text-decoration: underline; text-underline-offset: 6px; }
+
+/* Espera: el código grande a la izquierda, el QR a la derecha */
+.espera { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(24px, 4vw, 72px); align-items: center; flex: 1; }
+.entrar { display: flex; flex-direction: column; gap: clamp(18px, 3vh, 36px); }
+.codigo { display: flex; align-items: center; gap: clamp(6px, 0.9vw, 16px); }
+.separador { width: clamp(10px, 1.6vw, 28px); }
+.gema { position: relative; display: inline-grid; place-items: center; width: clamp(64px, 8vw, 150px); aspect-ratio: 100 / 110; }
+.gemaFondo { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.35)); }
+.gemaDigito { position: relative; font-weight: 900; font-size: clamp(36px, 4.8vw, 92px); line-height: 1; margin-top: -12%; text-shadow: 0 3px 0 rgba(90, 6, 32, 0.55); }
+
+.lado { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.qr { width: min(100%, clamp(220px, 28vw, 460px)); background: #fff; border-radius: 28px; padding: clamp(14px, 1.6vw, 26px); box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.6); }
+.qr :global(svg) { display: block; width: 100%; height: auto; }
+.qrTexto { font-size: clamp(16px, 1.3vw, 24px); color: var(--rosa); text-align: center; margin: 0; max-width: 26ch; }
+
+/* Jugadores: aparecen con un saltito cuando entran */
+.jugadores { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+.jugador {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--vino-alto); border: 2px solid rgba(255, 211, 223, 0.25);
+  border-radius: 999px; padding: 10px 22px 10px 14px;
+  font-weight: 800; font-size: clamp(18px, 1.6vw, 30px);
+  animation: entra 420ms cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+.listo { border-color: var(--oro); background: rgba(245, 180, 0, 0.16); }
+.bandera { display: inline-block; width: 1.5em; height: auto; border-radius: 4px; font-size: 1.2em; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.2); }
+.banderaChica { display: inline-block; width: 1.4em; height: auto; border-radius: 3px; vertical-align: -0.15em; }
+.vacio { font-size: clamp(16px, 1.4vw, 26px); color: var(--rosa); padding: 12px 0; }
+@keyframes entra { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+/* Durante el juego */
+.juegoEnCurso { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 24px; }
+.juegoEnCurso .como { max-width: none; }
+.letraGrande { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.letraGrande .gema { width: clamp(120px, 14vw, 260px); }
+.letraGrande .gemaDigito { font-size: clamp(64px, 8vw, 160px); }
+
+/* Podio: sube una sola vez */
+.podioCaja { flex: 1; display: flex; flex-direction: column; align-items: center; gap: clamp(16px, 3vh, 36px); text-align: center; }
+.podio { display: flex; align-items: flex-end; justify-content: center; gap: clamp(10px, 1.6vw, 28px); width: 100%; max-width: 1100px; }
+.puesto { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; }
+.banderaGrande { width: clamp(52px, 5vw, 96px); height: auto; border-radius: 8px; font-size: clamp(34px, 3.6vw, 64px); box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.5); }
+.nombrePodio { font-weight: 900; font-size: clamp(22px, 2.6vw, 48px); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.valor { font-weight: 800; font-size: clamp(16px, 1.5vw, 28px); color: var(--rosa); }
+.escalon { width: 100%; border-radius: 22px 22px 0 0; display: grid; place-items: center; animation: sube 900ms cubic-bezier(0.2, 1, 0.3, 1) both; transform-origin: bottom; }
+.escalon span { font-weight: 900; font-size: clamp(48px, 6vw, 120px); color: rgba(62, 10, 31, 0.75); }
+.p1 .escalon { height: clamp(180px, 34vh, 380px); background: linear-gradient(180deg, #ffd34d, var(--oro)); }
+.p2 .escalon { height: clamp(130px, 25vh, 280px); background: linear-gradient(180deg, #eef0f4, #b9c0cb); animation-delay: 150ms; }
+.p3 .escalon { height: clamp(100px, 19vh, 210px); background: linear-gradient(180deg, #f3b07c, #c97a45); animation-delay: 300ms; }
+@keyframes sube { from { transform: scaleY(0.05); } to { transform: scaleY(1); } }
+.resto { margin: 0; padding: 0 0 0 1.4em; font-size: clamp(18px, 1.6vw, 28px); font-weight: 700; display: grid; gap: 6px; text-align: left; }
+.resto span { color: var(--rosa); margin-left: 8px; }
+
+@media (max-width: 760px) {
+  .espera { grid-template-columns: 1fr; }
+  .gema { width: clamp(44px, 13vw, 80px); }
+  .gemaDigito { font-size: clamp(26px, 8vw, 48px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jugador, .escalon { animation: none; }
+}

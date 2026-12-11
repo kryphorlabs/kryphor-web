@@ -1,0 +1,30 @@
+/* Páginas cortas de Maru (escribir el código de la sala, invitación del QR). Mismo vino y rubí del televisor. */
+.pagina {
+  min-height: 100vh;
+  background: radial-gradient(70% 50% at 80% 0%, rgba(232, 69, 122, 0.3), transparent 70%), #3e0a1f;
+  color: #fff;
+  font-family: var(--fuente-maru), system-ui, sans-serif;
+  display: grid;
+  place-items: center;
+  padding: 28px 20px;
+}
+.caja { width: 100%; max-width: 520px; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; }
+.gema { width: 84px; height: auto; filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.35)); }
+.titulo { font-weight: 900; font-size: clamp(30px, 6vw, 46px); line-height: 1.08; margin: 0; }
+.texto { color: #ffd3df; font-size: 19px; line-height: 1.45; margin: 0; max-width: 34ch; }
+.campo {
+  width: 100%; max-width: 360px; text-align: center; font: inherit; font-weight: 900; font-size: 52px; letter-spacing: 0.18em;
+  color: #3e0a1f; background: #fff; border: 0; border-radius: 22px; padding: 14px 10px;
+}
+.campo:focus-visible { outline: 4px solid #f5b400; outline-offset: 3px; }
+.principal, .secundario {
+  width: 100%; max-width: 360px; display: block; border-radius: 999px; padding: 18px 22px;
+  font: inherit; font-weight: 900; font-size: 21px; text-decoration: none; cursor: pointer; border: 0;
+}
+.principal { background: #c8174f; color: #fff; box-shadow: 0 14px 30px -14px rgba(200, 23, 79, 0.9); }
+.principal:disabled { opacity: 0.45; cursor: default; }
+.secundario { background: transparent; color: #fff; border: 2px solid rgba(255, 211, 223, 0.5); }
+.principal:focus-visible, .secundario:focus-visible { outline: 4px solid #f5b400; outline-offset: 3px; }
+.codigo { font-weight: 900; font-size: 54px; letter-spacing: 0.12em; margin: 0; }
+.pequeno { color: #ffd3df; font-size: 15px; margin: 0; }
+.pequeno a { color: #fff; }
