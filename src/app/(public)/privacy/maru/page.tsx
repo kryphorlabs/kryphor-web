@@ -73,7 +73,7 @@ const versiones: Version[] = [
         titulo: "4d. Chat de la ventana (solo si lo activas)",
         parrafos: [
           "En el jardín hay un chat privado opcional para conversar con alguien que conoces en persona. No es una red social: no hay buscador ni lista de personas. Cada celular recibe un código de 8 números, y el chat solo se abre cuando las dos personas escriben el código de la otra.",
-          "Los mensajes son solo de texto (sin fotos ni audios) y van cifrados de extremo a extremo: se cifran en tu celular con una llave que nunca sale de él, y solo el celular de la otra persona puede leerlos. En Firebase (de Google) se guarda únicamente el texto cifrado, tu código, una llave pública, a quién agregaste si estás en los chats, jugando en Maru o fuera, y la hora de la última vez (solo la ven tus contactos, como un punto verde, naranja o rojo). Nosotros no podemos leer los mensajes.",
+          "Los mensajes son solo de texto (sin fotos ni audios) y van cifrados de extremo a extremo: se cifran en tu celular con una llave que nunca sale de él, y solo el celular de la otra persona puede leerlos. En Firebase (de Google) se guarda únicamente el texto cifrado, tu código, una llave pública, a quién agregaste y si estás en los chats, jugando en Maru o fuera, y la hora de la última vez (solo la ven tus contactos, como un punto verde, naranja o rojo). Nosotros no podemos leer los mensajes.",
           "Puedes bloquear o quitar a una persona, borrar una conversación (se borra para las dos) y borrar tu chat y tu código cuando quieras, desde la misma ventana. Si denuncias a alguien, se nos envían los últimos mensajes que esa persona te escribió (los descifra tu celular, con tu permiso) solo para revisar el caso; luego se borran.",
           "Reglas: úsalo solo con personas que conoces en persona y nunca envíes dinero ni datos de tu banco. Si alguien te incomoda, bloquéalo y denúncialo, o escríbenos a " + CORREO + ".",
         ],
@@ -84,6 +84,19 @@ const versiones: Version[] = [
           "En Ajustes puedes conectar tu cuenta de Google para guardar una copia de tu progreso (rubíes, planta, jardín, niveles, días sin faltar y tu lugar en la tabla) y recuperarla si cambias de celular. Es opcional.",
           "Al conectarla, Google nos comparte tu nombre, tu correo y un identificador de tu cuenta. Tu nombre y correo solo se muestran en tu propio celular; no aparecen en la tabla ni en el chat. La copia de tu progreso se guarda en Firebase y solo tú puedes leerla.",
           "Puedes borrar tu cuenta y todos tus datos de internet (copia, tabla y chat) en Ajustes → Guardar mi progreso → Borrar mi cuenta y mis datos de internet. También puedes pedirlo escribiendo a " + CORREO + ".",
+        ],
+      },
+      {
+        titulo: "4f. Jugar en pareja o en grupo (solo si lo usas)",
+        parrafos: [
+          "Si creas una sala o entras a una con un código, en Firebase se guardan durante un día: el juego, tu nombre de pila, la bandera del país de tu celular y tu resultado (puntos o tiempo). Los ven las personas de esa sala y la pantalla de la sala en kryphorlabs.com, que solo funciona con el código. Después de un día la sala se borra sola.",
+        ],
+      },
+      {
+        titulo: "4g. Palabras que Maru aprende",
+        parrafos: [
+          "En Stop, si escribes una palabra que Maru no conoce, se envía a revisar junto con su categoría y el número anónimo de tu celular (para evitar abusos). La revisa nuestro propio servidor: la busca en Wikcionario y Wikipedia y decide con una inteligencia artificial que corre en nuestros equipos, sin enviarla a otras empresas. Si es correcta, queda en el diccionario de Maru para todos, sin ningún dato tuyo.",
+          "Las notificaciones del chat son opcionales: si las activas, se guarda en Firebase el código de notificaciones de tu celular, solo para avisarte que tienes un mensaje (nunca el texto). Si las apagas, ese código se borra. Lo que escribes sin internet queda guardado cifrado en tu celular hasta que se envía.",
         ],
       },
       {
@@ -186,7 +199,7 @@ const versiones: Version[] = [
         titulo: "4d. Window chat (only if you turn it on)",
         parrafos: [
           "In the garden there is an optional private chat to talk with someone you know in person. It is not a social network: there is no search and no list of people. Each phone gets an 8-digit code, and the chat opens only when both people enter each other's code.",
-          "Messages are text only (no photos or audio) and are end-to-end encrypted: they are encrypted on your phone with a key that never leaves it, and only the other person's phone can read them. Firebase (by Google) only stores the encrypted text, your code, a public key, whom you added whether you are in the chats, playing in Maru or away, and the time of the last time (only your contacts see it, as a green, orange or red dot). We cannot read the messages.",
+          "Messages are text only (no photos or audio) and are end-to-end encrypted: they are encrypted on your phone with a key that never leaves it, and only the other person's phone can read them. Firebase (by Google) only stores the encrypted text, your code, a public key, whom you added and whether you are in the chats, playing in Maru or away, and the time of the last time (only your contacts see it, as a green, orange or red dot). We cannot read the messages.",
           "You can block or remove a person, delete a conversation (it is deleted for both) and delete your chat and code at any time from the same window. If you report someone, the last messages that person sent you are sent to us (decrypted by your phone, with your permission) only to review the case; then they are deleted.",
           "Rules: use it only with people you know in person and never send money or bank details. If someone makes you uncomfortable, block and report them, or write to " + CORREO + ".",
         ],
@@ -197,6 +210,19 @@ const versiones: Version[] = [
           "In Settings you can connect your Google account to save a copy of your progress (rubies, plant, garden, levels, days in a row and your ranking spot) and restore it if you change phones. It is optional.",
           "When you connect it, Google shares your name, email and an account identifier with us. Your name and email are only shown on your own phone; they do not appear in the ranking or the chat. Your progress copy is stored in Firebase and only you can read it.",
           "You can delete your account and all your online data (backup, ranking and chat) in Settings → Save my progress → Delete my account and online data. You can also request it by writing to " + CORREO + ".",
+        ],
+      },
+      {
+        titulo: "4f. Playing in pairs or groups (only if you use it)",
+        parrafos: [
+          "If you create a room or join one with a code, Firebase keeps for one day: the game, your first name, the flag of your phone's country and your result (points or time). People in that room can see them, and so can the room screen on kryphorlabs.com, which only works with the code. After one day the room is deleted automatically.",
+        ],
+      },
+      {
+        titulo: "4g. Words Maru learns",
+        parrafos: [
+          "In Stop, if you write a word Maru doesn't know, it is sent for review with its category and your phone's anonymous number (to prevent abuse). Our own server reviews it: it looks it up on Wiktionary and Wikipedia and decides with an artificial intelligence running on our own machines, without sending it to other companies. If it's correct, it joins Maru's dictionary for everyone, with no data about you.",
+          "Chat notifications are optional: if you turn them on, Firebase stores your phone's notification code, only to tell you that you have a message (never the text). If you turn them off, that code is deleted. What you write without internet stays encrypted on your phone until it is sent.",
         ],
       },
       {
@@ -299,7 +325,7 @@ const versiones: Version[] = [
         titulo: "4d. Chat da janela (só se você ativar)",
         parrafos: [
           "No jardim há um chat privado opcional para conversar com alguém que você conhece pessoalmente. Não é uma rede social: não há busca nem lista de pessoas. Cada celular recebe um código de 8 números, e o chat só abre quando as duas pessoas digitam o código uma da outra.",
-          "As mensagens são só de texto (sem fotos nem áudios) e têm criptografia de ponta a ponta: são cifradas no seu celular com uma chave que nunca sai dele, e só o celular da outra pessoa pode lê-las. No Firebase (do Google) fica guardado apenas o texto cifrado, seu código, uma chave pública, quem você adicionou se você está nos chats, jogando na Maru ou fora, e a hora da última vez (só seus contatos veem, como um ponto verde, laranja ou vermelho). Nós não podemos ler as mensagens.",
+          "As mensagens são só de texto (sem fotos nem áudios) e têm criptografia de ponta a ponta: são cifradas no seu celular com uma chave que nunca sai dele, e só o celular da outra pessoa pode lê-las. No Firebase (do Google) fica guardado apenas o texto cifrado, seu código, uma chave pública, quem você adicionou e se você está nos chats, jogando na Maru ou fora, e a hora da última vez (só seus contatos veem, como um ponto verde, laranja ou vermelho). Nós não podemos ler as mensagens.",
           "Você pode bloquear ou remover uma pessoa, apagar uma conversa (apaga para as duas) e apagar seu chat e seu código quando quiser, na mesma janela. Se você denunciar alguém, as últimas mensagens que essa pessoa enviou são enviadas a nós (decifradas pelo seu celular, com sua permissão) só para analisar o caso; depois são apagadas.",
           "Regras: use só com pessoas que você conhece pessoalmente e nunca envie dinheiro nem dados do banco. Se alguém incomodar, bloqueie e denuncie, ou escreva para " + CORREO + ".",
         ],
@@ -310,6 +336,19 @@ const versiones: Version[] = [
           "Em Ajustes você pode conectar sua conta Google para guardar uma cópia do seu progresso (rubis, planta, jardim, níveis, dias seguidos e seu lugar no ranking) e recuperá-la se trocar de celular. É opcional.",
           "Ao conectar, o Google compartilha conosco seu nome, seu e-mail e um identificador da conta. Seu nome e e-mail só aparecem no seu próprio celular; não aparecem no ranking nem no chat. A cópia do progresso fica no Firebase e só você pode lê-la.",
           "Você pode apagar sua conta e todos os seus dados da internet (cópia, ranking e chat) em Ajustes → Salvar meu progresso → Apagar minha conta e meus dados da internet. Também pode pedir escrevendo para " + CORREO + ".",
+        ],
+      },
+      {
+        titulo: "4f. Jogar em dupla ou em grupo (só se você usar)",
+        parrafos: [
+          "Se você criar uma sala ou entrar em uma com um código, o Firebase guarda por um dia: o jogo, seu primeiro nome, a bandeira do país do seu celular e seu resultado (pontos ou tempo). As pessoas da sala podem ver, assim como a tela da sala em kryphorlabs.com, que só funciona com o código. Depois de um dia a sala é apagada sozinha.",
+        ],
+      },
+      {
+        titulo: "4g. Palavras que a Maru aprende",
+        parrafos: [
+          "No Stop, se você escrever uma palavra que a Maru não conhece, ela é enviada para revisão com a categoria e o número anônimo do seu celular (para evitar abusos). Nosso próprio servidor revisa: procura no Wikcionário e na Wikipédia e decide com uma inteligência artificial que roda em nossos equipamentos, sem enviar a outras empresas. Se estiver certa, entra no dicionário da Maru para todos, sem nenhum dado seu.",
+          "As notificações do chat são opcionais: se você ativar, o Firebase guarda o código de notificações do seu celular, só para avisar que você tem uma mensagem (nunca o texto). Se desativar, esse código é apagado. O que você escreve sem internet fica guardado cifrado no seu celular até ser enviado.",
         ],
       },
       {
