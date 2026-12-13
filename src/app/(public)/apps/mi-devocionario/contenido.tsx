@@ -85,9 +85,6 @@ export default function ContenidoMiDevocionario() {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.8, ease: curva }}
             />
-            <p className="font-poppins font-semibold text-xs tracking-[0.2em] uppercase mb-3" style={{ color: DORADO }}>
-              Kryphor Labs
-            </p>
             <h1 className="font-poppins font-bold text-4xl sm:text-6xl mb-4 text-white">
               Mi Devocionario
             </h1>
@@ -96,47 +93,34 @@ export default function ContenidoMiDevocionario() {
             </p>
             <BotonPlayStore />
             <p className="font-inter text-sm mt-6" style={{ color: "rgba(255,255,255,0.55)" }}>
-              Gratis · 17 idiomas · Funciona sin internet
+              Gratis, en 17 idiomas y funciona sin internet.
             </p>
           </motion.div>
 
           <motion.div
             className="flex justify-center"
             initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: [0, -10, 0] }}
-            transition={{ opacity: { duration: 0.8, delay: 0.2 }, y: { duration: 6, repeat: Infinity, ease: "easeInOut" } }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2, ease: curva }}
           >
             <Celular src="/promo/capturas/oraciones.webp" alt="Pantalla principal de Mi Devocionario" ancho={250} />
           </motion.div>
         </div>
       </section>
 
-      {/* Características */}
+      {/* Características: una lista que se lee de corrido, no seis tarjetas iguales */}
       <section className="py-20 sm:py-24">
-        <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {caracteristicas.map((c, i) => (
-            <motion.div
-              key={c.titulo}
-              className="glass rounded-2xl p-6"
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-40px" }}
-              transition={{ duration: 0.55, delay: i * 0.07, ease: curva }}
-              whileHover={{ y: -4 }}
-            >
-              <div className="w-11 h-11 rounded-xl flex items-center justify-center mb-4"
-                style={{ background: "rgba(212,175,55,0.12)", border: "1px solid rgba(212,175,55,0.25)" }}>
-                <c.icono size={20} style={{ color: DORADO }} />
+        <ul className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-14 grid grid-cols-1 md:grid-cols-2 gap-x-14 gap-y-9">
+          {caracteristicas.map((c) => (
+            <li key={c.titulo} className="flex gap-5">
+              <c.icono size={26} strokeWidth={1.75} style={{ color: DORADO, flexShrink: 0, marginTop: 2 }} aria-hidden />
+              <div>
+                <h2 className="font-poppins font-semibold text-xl mb-1.5" style={{ color: "var(--fg)" }}>{c.titulo}</h2>
+                <p className="font-inter text-base leading-relaxed" style={{ color: "var(--fg-muted)" }}>{c.texto}</p>
               </div>
-              <h2 className="font-poppins font-semibold text-lg mb-2" style={{ color: "var(--fg)" }}>
-                {c.titulo}
-              </h2>
-              <p className="font-inter text-sm leading-relaxed" style={{ color: "var(--fg-muted)" }}>
-                {c.texto}
-              </p>
-            </motion.div>
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
 
       {/* Capturas reales */}

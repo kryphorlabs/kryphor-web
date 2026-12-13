@@ -7,7 +7,8 @@ const columnas = [
     enlaces: [
       { label: "Desarrollo de software", href: "/labs" },
       { label: "Mi Devocionario", href: "/apps/mi-devocionario" },
-      { label: "Aplicaciones", href: "/apps" },
+      { label: "Maru", href: "/maru" },
+      { label: "Todas las apps", href: "/apps" },
     ],
   },
   ...(GESTIONES_VISIBLE ? [{

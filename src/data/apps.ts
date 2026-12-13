@@ -13,6 +13,8 @@ export interface App {
   subsidiary?: string;
   /** Página propia de la app dentro del sitio. */
   pagina?: string;
+  /** Ícono real de la app (el mismo de Google Play). */
+  logo?: string;
 }
 
 export const statusLabels: Record<App["status"], string> = {
@@ -35,6 +37,7 @@ export const apps: App[] = [
     subsidiary: "Kryphor Labs",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.devocionario.app",
     pagina: "/apps/mi-devocionario",
+    logo: "/logos/mi-devocionario-icono.png",
     features: [
       "Santo Rosario completo",
       "Más de 20 novenas",
@@ -56,6 +59,7 @@ export const apps: App[] = [
     subsidiary: "Kryphor Labs",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.marumente.app",
     pagina: "/maru",
+    logo: "/logos/maru-icono.png",
     features: ["19 juegos", "Jugar juntos", "13 idiomas", "Letra grande", "Gratis"],
   },
 ];

@@ -72,7 +72,7 @@ const empresas = [
     desc: "Desarrollo de software y apps propias como Mi Devocionario y Maru.",
     chips: ["Software a la medida", "Mi Devocionario", "Apps y plataformas"],
     cta: "Conocer Kryphor Labs",
-    fondo: "linear-gradient(150deg, #5B54F0 0%, #4F46E5 40%, #3730A3 100%)",
+    fondo: "#4338CA",
     brillo: "rgba(199,210,254,0.45)",
     Vista: VistaLabs,
   },
@@ -93,9 +93,9 @@ export default function GrupoEmpresasSection() {
   return (
     <section className="pb-24 sm:pb-32">
       <div className="kl-container">
-        <p className="font-inter font-medium text-sm text-center mb-8 text-slate-500">Elige con quién hablar</p>
+        {GESTIONES_VISIBLE && <p className="font-inter font-medium text-sm text-center mb-8 text-slate-500">Elige con quién hablar</p>}
 
-        <div className={`grid grid-cols-1 gap-6 mx-auto ${GESTIONES_VISIBLE ? "lg:grid-cols-2 max-w-6xl" : "max-w-3xl"}`}>
+        <div className={`grid grid-cols-1 gap-6 mx-auto max-w-6xl ${GESTIONES_VISIBLE ? "lg:grid-cols-2" : ""}`}>
           {empresas.filter((e) => GESTIONES_VISIBLE || e.href !== GESTIONES_URL).map((e, i) => (
             <motion.a
               key={e.nombre}
@@ -110,7 +110,6 @@ export default function GrupoEmpresasSection() {
                 style={{ background: `radial-gradient(circle, ${e.brillo}, transparent 70%)` }} />
 
               <div className="flex flex-col flex-1">
-                <p className="font-inter font-semibold text-[12px] uppercase tracking-[0.16em] text-white/60 mb-3">{e.linea}</p>
                 <h2 className="font-inter font-semibold tracking-[-0.03em] mb-4" style={{ fontSize: "clamp(28px, 3vw, 38px)", lineHeight: 1.05 }}>
                   {e.nombre}
                 </h2>

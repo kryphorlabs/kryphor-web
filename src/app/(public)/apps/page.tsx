@@ -1,231 +1,65 @@
-"use client";
-import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { BookOpen, ChevronDown, Check, Wifi, Download, Layers } from "lucide-react";
-import { apps, type App } from "@/data/apps";
-import { useApp } from "@/lib/providers";
+import type { Metadata } from "next";
+import { apps } from "@/data/apps";
 
-const copy = {
-  es: {
-    eyebrow: "Ecosistema",
-    title: "Nuestro ecosistema.",
-    sub: "Aplicaciones construidas para acompañarte cada día. Cada una aparece aquí cuando ya está publicada.",
-    status: {
-      disponible:      "Disponible",
-      "en-desarrollo": "En desarrollo",
-      proximamente:    "Próximamente",
-    },
-    statusColor: {
-      disponible:      "#22c55e",
-      "en-desarrollo": "#38BDF8",
-      proximamente:    "#818CF8",
-    },
-    features:  "Características",
-    download:  "Descargar APK",
-    playStore: "Descargar en Google Play",
-    tiendas: "Por ahora en Google Play · Muy pronto en App Store",
-    catLabel: {
-      Espiritual:   "Espiritual",
-      Conectividad: "Conectividad",
-      Productividad:"Productividad",
-      Bienestar:    "Bienestar",
-      Finanzas:     "Finanzas",
-      Agrícola:     "Agrícola",
-    },
-    expand:    "Ver detalles",
-    collapse:  "Cerrar",
-  },
-  en: {
-    eyebrow: "Ecosystem",
-    title: "Our ecosystem.",
-    sub: "Applications built to accompany you every day. Each one appears here once it is published.",
-    status: {
-      disponible:      "Available",
-      "en-desarrollo": "In Development",
-      proximamente:    "Coming Soon",
-    },
-    statusColor: {
-      disponible:      "#22c55e",
-      "en-desarrollo": "#38BDF8",
-      proximamente:    "#818CF8",
-    },
-    features:  "Features",
-    download:  "Download APK",
-    playStore: "Get it on Google Play",
-    tiendas: "On Google Play for now · App Store coming soon",
-    catLabel: {
-      Espiritual:   "Spiritual",
-      Conectividad: "Connectivity",
-      Productividad:"Productivity",
-      Bienestar:    "Wellness",
-      Finanzas:     "Finance",
-      Agrícola:     "Agricultural",
-    },
-    expand:    "Details",
-    collapse:  "Close",
-  },
+export const metadata: Metadata = {
+  title: "Apps",
+  description: "Las apps de Kryphor Labs publicadas en Google Play: Mi Devocionario y Maru.",
+  alternates: { canonical: "/apps" },
 };
 
-const categoryIcons: Record<App["category"], typeof Layers> = {
-  Espiritual:   BookOpen,
-  Conectividad: Wifi,
-  Productividad: Layers,
-  Bienestar:    Layers,
-  Finanzas:     Layers,
-  Agrícola:     Layers,
-};
-
-
+/**
+ * Las apps publicadas, abiertas de una vez: ícono real, qué es, qué trae y dónde bajarla.
+ * Regla del sitio: aquí solo aparecen las que ya están en Google Play.
+ */
 export default function AppsPage() {
-  const { lang } = useApp();
-  const c = copy[lang];
-  const [expanded, setExpanded] = useState<string | null>(null);
-
-  const toggle = (id: string) => setExpanded(expanded === id ? null : id);
-
+  const publicadas = apps.filter((a) => a.status === "disponible");
   return (
-    <div className="min-h-screen pt-16" style={{ background: "var(--bg)" }}>
-
-      {/* Page header */}
-      <div className="py-32 border-b" style={{ borderColor: "var(--border)", background: "var(--bg-2)" }}>
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.55 }}
-          className="max-w-5xl mx-auto px-8 sm:px-12"
-        >
-          <p className="font-poppins font-semibold text-xs tracking-widest uppercase mb-5"
-            style={{ color: "var(--accent)" }}>
-            {c.eyebrow}
-          </p>
-          <h1 className="font-poppins font-bold leading-tight mb-5"
-            style={{ fontSize: "clamp(36px, 6vw, 72px)", color: "var(--fg)" }}>
-            {c.title}
-          </h1>
-          <p className="font-inter text-base sm:text-lg max-w-lg"
-            style={{ color: "var(--fg-muted)" }}>
-            {c.sub}
-          </p>
-          <p className="font-inter text-sm font-semibold mt-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full"
-            style={{ color: "var(--fg-muted)", border: "1px solid var(--border, rgba(15,23,42,0.12))" }}>
-            {c.tiendas}
-          </p>
-        </motion.div>
+    <div className="bg-white">
+      <div className="kl-container max-w-5xl pt-36 pb-12 sm:pt-44">
+        <h1 className="font-inter font-semibold tracking-[-0.04em] text-slate-900" style={{ fontSize: "clamp(40px, 6vw, 72px)", lineHeight: 1 }}>
+          Nuestras apps
+        </h1>
+        <p className="font-inter text-slate-600 mt-5 max-w-xl" style={{ fontSize: "clamp(17px, 1.6vw, 20px)", lineHeight: 1.6 }}>
+          Gratis en Google Play. Una app aparece aquí solo cuando ya está publicada y funcionando.
+        </p>
       </div>
 
-      <div className="max-w-5xl mx-auto px-8 sm:px-12 py-20">
-
-
-        {/* App cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          {apps.map(app => {
-            const CatIcon = categoryIcons[app.category];
-            const isOpen = expanded === app.id;
-            const statusColor = c.statusColor[app.status];
-
-            return (
-              <motion.div
-                key={app.id}
-                layout
-                className="rounded-2xl overflow-hidden cursor-pointer select-none transition-all duration-300"
-                style={{
-                  background: "var(--bg-2)",
-                  border: `1px solid ${isOpen ? `${app.color}30` : "var(--border)"}`,
-                }}
-                onClick={() => toggle(app.id)}
-                whileHover={{ y: isOpen ? 0 : -4 }}
-                transition={{ duration: 0.2 }}
-              >
-                {/* Card header */}
-                <div className="flex items-center gap-5 px-8 py-7">
-                  <div className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
-                    style={{ background: `${app.color}15` }}>
-                    <CatIcon size={20} style={{ color: app.color }} />
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <h3 className="font-poppins font-semibold text-base" style={{ color: "var(--fg)" }}>
-                      {app.name}
-                    </h3>
-                    <p className="font-inter text-sm mt-1" style={{ color: "var(--fg-muted)" }}>
-                      {app.tagline}
-                    </p>
-                  </div>
-                  <div className="flex items-center gap-3 flex-shrink-0">
-                    <span className="hidden sm:inline-block font-poppins font-semibold text-xs px-2.5 py-1 rounded-full"
-                      style={{ color: statusColor, background: `${statusColor}15`, border: `1px solid ${statusColor}25` }}>
-                      {c.status[app.status]}
-                    </span>
-                    <motion.div animate={{ rotate: isOpen ? 180 : 0 }} transition={{ duration: 0.25 }}>
-                      <ChevronDown size={17} style={{ color: "var(--fg-muted)" }} />
-                    </motion.div>
-                  </div>
-                </div>
-
-                {/* Expandable */}
-                <AnimatePresence initial={false}>
-                  {isOpen && (
-                    <motion.div
-                      key="content"
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3, ease: "easeInOut" }}
-                      className="overflow-hidden"
-                    >
-                      <div className="px-8 pb-8 border-t" style={{ borderColor: "var(--border)" }}>
-                        <p className="font-inter text-sm leading-relaxed mt-6 mb-6"
-                          style={{ color: "var(--fg-muted)", lineHeight: 1.8 }}>
-                          {app.description}
-                        </p>
-                        <p className="font-poppins font-semibold text-xs tracking-widest uppercase mb-4"
-                          style={{ color: "var(--accent)" }}>
-                          {c.features}
-                        </p>
-                        <div className="flex flex-wrap gap-2.5 mb-6">
-                          {app.features.map(f => (
-                            <span key={f}
-                              className="inline-flex items-center gap-1.5 text-xs px-3 py-1.5 rounded-lg font-inter"
-                              style={{ background: `${app.color}12`, color: app.color }}>
-                              <Check size={10} />
-                              {f}
-                            </span>
-                          ))}
-                        </div>
-                        {app.pagina && (
-                          <a href={app.pagina}
-                            onClick={e => e.stopPropagation()}
-                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-poppins font-semibold text-sm mr-2.5 mb-2.5 transition-all duration-200 hover:opacity-90"
-                            style={{ border: `1.5px solid ${app.color}`, color: app.color }}>
-                            Conocer la app
-                          </a>
-                        )}
-                        {app.playStoreUrl && (
-                          <a href={app.playStoreUrl} target="_blank" rel="noopener noreferrer"
-                            onClick={e => e.stopPropagation()}
-                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-poppins font-semibold text-sm text-white transition-all duration-200 hover:opacity-90"
-                            style={{ background: `linear-gradient(135deg, ${app.color}, ${app.color}aa)` }}>
-                            <Download size={14} />
-                            {c.playStore}
-                          </a>
-                        )}
-                        {app.apkUrl && (
-                          <a href={app.apkUrl} download
-                            onClick={e => e.stopPropagation()}
-                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-poppins font-semibold text-sm text-white transition-all duration-200 hover:opacity-90"
-                            style={{ background: `linear-gradient(135deg, ${app.color}, ${app.color}aa)` }}>
-                            <Download size={14} />
-                            {c.download}
-                          </a>
-                        )}
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </motion.div>
-            );
-          })}
-        </div>
-      </div>
+      <ul className="kl-container max-w-5xl pb-28 grid gap-6">
+        {publicadas.map((app) => (
+          <li key={app.id} className="rounded-[1.75rem] p-7 sm:p-10 grid sm:grid-cols-[112px_1fr] gap-7 items-start"
+            style={{ background: `color-mix(in srgb, ${app.color} 9%, #fff)` }}>
+            {app.logo && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={app.logo} alt={`Ícono de ${app.name}`} width={112} height={112} className="w-20 sm:w-28 h-auto rounded-[1.6rem] shadow-[0_14px_30px_-14px_rgba(15,23,42,0.45)]" />
+            )}
+            <div>
+              <h2 className="font-inter font-semibold tracking-[-0.03em] text-slate-900" style={{ fontSize: "clamp(28px, 3vw, 38px)", lineHeight: 1.1 }}>
+                {app.name}
+              </h2>
+              <p className="font-inter text-lg text-slate-700 mt-2">{app.tagline}</p>
+              <p className="font-inter text-[16px] text-slate-600 mt-4 max-w-2xl" style={{ lineHeight: 1.7 }}>{app.description}</p>
+              <ul className="flex flex-wrap gap-2 mt-6">
+                {app.features.map((f) => (
+                  <li key={f} className="font-inter text-sm font-medium text-slate-700 bg-white rounded-full px-3.5 py-1.5 border border-slate-200">{f}</li>
+                ))}
+              </ul>
+              <div className="flex flex-wrap gap-3 mt-8">
+                {app.pagina && (
+                  <a href={app.pagina} className="inline-flex items-center rounded-full px-6 py-3 font-inter font-semibold text-white" style={{ background: `color-mix(in srgb, ${app.color} 72%, #000)` }}>
+                    Conocer {app.name}
+                  </a>
+                )}
+                {app.playStoreUrl && (
+                  <a href={app.playStoreUrl} target="_blank" rel="noopener noreferrer"
+                    className="inline-flex items-center rounded-full px-6 py-3 font-inter font-semibold text-slate-900 bg-white border border-slate-300 hover:border-slate-900">
+                    Abrir en Google Play
+                  </a>
+                )}
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

@@ -8,11 +8,11 @@ const copy = {
   es: {
     back: "Volver",
     eyebrow: "Contacto",
-    title: "Hablemos.",
-    sub: "¿Tienes un proyecto, una pregunta o simplemente quieres saludar? Estamos aquí para escucharte.",
-    emailLabel: "Email", locationLabel: "Ubicación", location: "Colombia",
+    title: "Cuéntanos tu idea",
+    sub: "Un proyecto, una pregunta o algo que te quita tiempo en tu negocio. Te respondemos por correo con un camino claro.",
+    emailLabel: "Correo", locationLabel: "Dónde estamos", location: "Armenia, Quindío, Colombia",
     name: "Nombre", namePh: "Tu nombre completo",
-    email: "Email", emailPh: "tu@email.com",
+    email: "Correo", emailPh: "tu@correo.com",
     subject: "Asunto", subjectPh: "¿De qué se trata?",
     message: "Mensaje", messagePh: "Cuéntanos tu idea, proyecto o pregunta...",
     send: "Enviar mensaje", sending: "Enviando...",
@@ -88,7 +88,7 @@ export default function ContactPage() {
           <p className="font-inter text-base mb-8" style={{ color: "var(--fg-muted)" }}>{c.successSub}</p>
           <a href="/"
             className="inline-flex items-center gap-2.5 px-8 py-4 rounded-xl font-poppins font-semibold text-white text-sm"
-            style={{ background: "linear-gradient(135deg, var(--accent), var(--accent-b))" }}>
+            style={{ background: "#0F172A" }}>
             <ArrowLeft size={15} /> {c.backHome}
           </a>
         </motion.div>
@@ -107,11 +107,7 @@ export default function ContactPage() {
           transition={{ duration: 0.6 }}
           className="mb-16"
         >
-          <p className="font-poppins font-semibold text-base tracking-widest uppercase mb-4"
-            style={{ color: "var(--accent)" }}>
-            {c.eyebrow}
-          </p>
-          <h1 className="font-poppins font-bold leading-tight mb-5"
+          <h1 className="font-inter font-semibold tracking-[-0.04em] leading-tight mb-5"
             style={{ fontSize: "clamp(40px, 6vw, 72px)", color: "var(--fg)" }}>
             {c.title}
           </h1>
@@ -139,7 +135,7 @@ export default function ContactPage() {
                   style={{ background: `${color}15` }}>
                   <Icon size={18} style={{ color }} />
                 </div>
-                <p className="font-poppins font-semibold text-xs tracking-widest uppercase mb-2"
+                <p className="font-inter font-semibold text-sm mb-1.5"
                   style={{ color: "var(--fg-muted)" }}>
                   {label}
                 </p>
@@ -163,14 +159,14 @@ export default function ContactPage() {
                 { key: "email", label: c.email, ph: c.emailPh, type: "email" },
               ].map(({ key, label, ph, type }) => (
                 <div key={key}>
-                  <label className="block font-poppins font-semibold text-xs tracking-widest uppercase mb-3"
-                    style={{ color: "var(--fg-muted)" }}>
+                  <label className="block font-inter font-semibold text-[15px] mb-2.5"
+                    style={{ color: "var(--fg)" }}>
                     {label}
                   </label>
                   <input required type={type} value={form[key as keyof typeof form]}
                     onChange={e => setForm({ ...form, [key]: e.target.value })}
                     placeholder={ph}
-                    className="w-full rounded-xl px-5 py-4 font-inter text-sm outline-none transition-all duration-200"
+                    className="w-full rounded-xl px-5 py-4 font-inter text-base outline-none transition-all duration-200"
                     style={inputStyle}
                     onFocus={e => (e.currentTarget.style.borderColor = "var(--accent)")}
                     onBlur={e => (e.currentTarget.style.borderColor = "var(--border)")}
@@ -180,14 +176,14 @@ export default function ContactPage() {
             </div>
 
             <div>
-              <label className="block font-poppins font-semibold text-xs tracking-widest uppercase mb-3"
-                style={{ color: "var(--fg-muted)" }}>
+              <label className="block font-inter font-semibold text-[15px] mb-2.5"
+                style={{ color: "var(--fg)" }}>
                 {c.subject}
               </label>
               <input required value={form.subject}
                 onChange={e => setForm({ ...form, subject: e.target.value })}
                 placeholder={c.subjectPh}
-                className="w-full rounded-xl px-5 py-4 font-inter text-sm outline-none transition-all duration-200"
+                className="w-full rounded-xl px-5 py-4 font-inter text-base outline-none transition-all duration-200"
                 style={inputStyle}
                 onFocus={e => (e.currentTarget.style.borderColor = "var(--accent)")}
                 onBlur={e => (e.currentTarget.style.borderColor = "var(--border)")}
@@ -195,14 +191,14 @@ export default function ContactPage() {
             </div>
 
             <div>
-              <label className="block font-poppins font-semibold text-xs tracking-widest uppercase mb-3"
-                style={{ color: "var(--fg-muted)" }}>
+              <label className="block font-inter font-semibold text-[15px] mb-2.5"
+                style={{ color: "var(--fg)" }}>
                 {c.message}
               </label>
               <textarea required rows={5} value={form.message}
                 onChange={e => setForm({ ...form, message: e.target.value })}
                 placeholder={c.messagePh}
-                className="w-full rounded-xl px-5 py-4 font-inter text-sm outline-none transition-all duration-200 resize-none"
+                className="w-full rounded-xl px-5 py-4 font-inter text-base outline-none transition-all duration-200 resize-none"
                 style={inputStyle}
                 onFocus={e => (e.currentTarget.style.borderColor = "var(--accent)")}
                 onBlur={e => (e.currentTarget.style.borderColor = "var(--border)")}
@@ -221,7 +217,7 @@ export default function ContactPage() {
 
             <button type="submit" disabled={state === "loading"}
               className="inline-flex items-center justify-center gap-2.5 px-10 py-5 rounded-xl font-poppins font-semibold text-sm text-white transition-all duration-200 hover:opacity-90 hover:scale-[1.02] disabled:opacity-50"
-              style={{ background: "linear-gradient(135deg, var(--accent), var(--accent-b))" }}>
+              style={{ background: "#0F172A" }}>
               <Send size={16} />
               {state === "loading" ? c.sending : c.send}
             </button>

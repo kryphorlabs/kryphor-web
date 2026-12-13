@@ -1,123 +1,75 @@
-"use client";
-import { motion } from "framer-motion";
-import { useApp } from "@/lib/providers";
+import type { Metadata } from "next";
 
-const techStack = [
-  "React Native", "Next.js", "Spring Boot", "Phaser.js",
-  "PostgreSQL", "Android", "Play Store",
-  "TypeScript", "Docker", "Tailwind CSS", "SQLite",
-];
-
-const copy = {
-  es: {
-    title: "Sobre", highlight: "Nosotros",
-    sub: "El estudio de software del Grupo Kryphor, nacido en el Quindío.",
-    story: {
-      title: "Nuestra historia",
-      p1: "Kryphor Labs nació en 2026 con una visión clara: crear tecnología que realmente importe. Fundada en Colombia, surgió de la necesidad de un ecosistema de software independiente que combinara calidad profesional con accesibilidad real para los usuarios latinoamericanos.",
-      p2: "Desde plataformas de publicidad digital hasta videojuegos y herramientas educativas, construimos con pasión y propósito. Cada producto es una declaración de que el talento latinoamericano puede competir a nivel global.",
-    },
-    mision: { title: "Misión", text: "Crear tecnología que mejore la vida de las personas, con calidad, propósito e impacto real." },
-    vision: { title: "Visión", text: "Ser una referencia latinoamericana en desarrollo de software independiente, accesible e innovador." },
-    tech: "Tecnologías",
-    trademark: "Kryphor Labs® — Marca registrada. Todos los productos, logotipos y materiales están protegidos por derechos de autor.",
-  },
-  en: {
-    title: "About", highlight: "Us",
-    sub: "The software studio of Grupo Kryphor, born in Quindío.",
-    story: {
-      title: "Our story",
-      p1: "Kryphor Labs was born in 2026 with a clear vision: create technology that truly matters. Founded in Colombia, it arose from the need for an independent software ecosystem combining professional quality with real accessibility for Latin American users.",
-      p2: "From digital advertising platforms to video games and educational tools, we build with passion and purpose. Every product is a statement that Latin American talent can compete at a global level.",
-    },
-    mision: { title: "Mission", text: "Build technology that improves people's lives, with quality, purpose and real impact." },
-    vision: { title: "Vision", text: "Become a Latin American reference in independent, accessible and innovative software." },
-    tech: "Technologies",
-    trademark: "Kryphor Labs® — Registered trademark. All products, logos and materials are protected by copyright.",
-  },
+export const metadata: Metadata = {
+  title: "Nosotros",
+  description: "Kryphor es un grupo pequeño del Quindío que hace software a la medida y apps propias como Mi Devocionario y Maru.",
+  alternates: { canonical: "/about" },
 };
 
+/** Lo hecho hasta hoy, con datos que se pueden comprobar. */
+const HECHO = [
+  { nombre: "Mi Devocionario", texto: "App de oración católica en 17 idiomas, en Google Play.", href: "/apps/mi-devocionario" },
+  { nombre: "Maru", texto: "19 juegos para la mente en 13 idiomas, para jugar solo o en familia.", href: "/maru" },
+  { nombre: "Anturi Multiservicios", texto: "Plataforma de afiliaciones y liquidaciones, en uso todos los días.", href: "https://www.anturimultiservicios.com" },
+  { nombre: "TecniHogar del Eje", texto: "Sitio con agenda de visitas y panel para el dueño.", href: "https://tecnihogardeleje.com.co" },
+];
+
+/** Cómo decidimos, dicho en concreto. */
+const CRITERIOS = [
+  { titulo: "Primero quien menos sabe de tecnología", texto: "Letra grande, botones amplios y palabras sencillas. Si un abuelo lo entiende, lo entiende cualquiera." },
+  { titulo: "Los datos son de cada persona", texto: "Pedimos solo lo necesario y cumplimos la Ley 1581 de 2012 de protección de datos personales." },
+  { titulo: "Se publica cuando funciona", texto: "Una app aparece en este sitio solo cuando ya está en Google Play y la gente la está usando." },
+];
+
 export default function AboutPage() {
-  const { lang, theme } = useApp();
-  const c = copy[lang];
-
   return (
-    <div className="min-h-screen pt-16" style={{ background: "var(--bg)" }}>
+    <div className="bg-white">
+      <div className="kl-container max-w-5xl pt-36 pb-16 sm:pt-44">
+        <h1 className="font-inter font-semibold tracking-[-0.04em] text-slate-900" style={{ fontSize: "clamp(40px, 6vw, 72px)", lineHeight: 1 }}>
+          Nosotros
+        </h1>
+        <p className="font-inter text-slate-700 mt-7 max-w-2xl" style={{ fontSize: "clamp(19px, 1.9vw, 24px)", lineHeight: 1.55 }}>
+          Kryphor es un grupo pequeño de Armenia, en el Quindío. Empezamos en 2026 con una idea sencilla:
+          hacer tecnología que la gente use de verdad, sin enredos.
+        </p>
+      </div>
 
-      {/* Header */}
-      <div className="relative py-28 border-b overflow-hidden"
-        style={{ background: "var(--bg-2)", borderColor: "var(--border)" }}>
-        <div className="absolute inset-0 pointer-events-none"
-          style={{ background: "radial-gradient(ellipse at 30% 50%, var(--glow-a), transparent 60%)" }} />
-        <div className="relative z-10 kl-container text-center">
-          <img
-            src={theme === "light" ? "/logos/kryphor_logo_light.png" : "/logos/kryphor_logo_transparent.png"}
-            alt="Kryphor Labs"
-            className="h-16 sm:h-20 w-auto object-contain mx-auto mb-10"
-          />
-          <h1 className="font-poppins font-bold mb-5"
-            style={{ fontSize: "clamp(36px, 5.5vw, 64px)", color: "var(--fg)" }}>
-            {c.title} <span className="gradient-text">{c.highlight}</span>
-          </h1>
-          <p className="font-inter text-lg max-w-xl mx-auto" style={{ color: "var(--fg-muted)" }}>
-            {c.sub}
-          </p>
+      <div className="kl-container max-w-5xl pb-20">
+        <h2 className="font-inter font-semibold tracking-[-0.03em] text-slate-900 text-3xl mb-8">Lo que hemos hecho</h2>
+        <ul className="divide-y divide-slate-200 border-y border-slate-200">
+          {HECHO.map((h) => (
+            <li key={h.nombre}>
+              <a href={h.href} {...(h.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                className="grid sm:grid-cols-[260px_1fr] gap-1 sm:gap-8 py-6 group">
+                <span className="font-inter font-semibold text-lg text-slate-900 group-hover:text-indigo-700">{h.nombre}</span>
+                <span className="font-inter text-[17px] text-slate-600">{h.texto}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="bg-slate-50">
+        <div className="kl-container max-w-5xl py-20">
+          <h2 className="font-inter font-semibold tracking-[-0.03em] text-slate-900 text-3xl mb-10">Cómo decidimos</h2>
+          <div className="grid md:grid-cols-3 gap-10">
+            {CRITERIOS.map((c) => (
+              <div key={c.titulo} className="border-t-2 border-slate-900 pt-5">
+                <h3 className="font-inter font-semibold text-lg text-slate-900 mb-2">{c.titulo}</h3>
+                <p className="font-inter text-[16px] text-slate-600" style={{ lineHeight: 1.65 }}>{c.texto}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
 
-      <div className="kl-container py-24 space-y-20">
-
-        {/* Story */}
-        <motion.section
-          initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
-          className="max-w-3xl">
-          <h2 className="font-poppins font-bold text-2xl mb-8" style={{ color: "var(--fg)" }}>
-            {c.story.title}
-          </h2>
-          <div className="space-y-6">
-            <p className="font-inter leading-relaxed" style={{ fontSize: "clamp(15px, 1.4vw, 17px)", color: "var(--fg-muted)", lineHeight: 2 }}>{c.story.p1}</p>
-            <p className="font-inter leading-relaxed" style={{ fontSize: "clamp(15px, 1.4vw, 17px)", color: "var(--fg-muted)", lineHeight: 2 }}>{c.story.p2}</p>
-          </div>
-        </motion.section>
-
-        {/* Mission + Vision */}
-        <section className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}
-            className="rounded-3xl"
-            style={{ background: "var(--bg-2)", border: "1px solid var(--border)", borderLeft: "3px solid var(--accent)", padding: "clamp(2rem, 3.5vw, 3.25rem)" }}>
-            <h3 className="font-poppins font-semibold text-xs tracking-widest uppercase mb-5" style={{ color: "var(--accent)" }}>{c.mision.title}</h3>
-            <p className="font-inter leading-relaxed" style={{ fontSize: "clamp(15px, 1.4vw, 17px)", color: "var(--fg-muted)", lineHeight: 2 }}>{c.mision.text}</p>
-          </motion.div>
-          <motion.div initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}
-            transition={{ delay: 0.08 }} className="rounded-3xl"
-            style={{ background: "var(--bg-2)", border: "1px solid var(--border)", borderLeft: "3px solid var(--accent-b)", padding: "clamp(2rem, 3.5vw, 3.25rem)" }}>
-            <h3 className="font-poppins font-semibold text-xs tracking-widest uppercase mb-5" style={{ color: "var(--accent-b)" }}>{c.vision.title}</h3>
-            <p className="font-inter leading-relaxed" style={{ fontSize: "clamp(15px, 1.4vw, 17px)", color: "var(--fg-muted)", lineHeight: 2 }}>{c.vision.text}</p>
-          </motion.div>
-        </section>
-
-        {/* Tech */}
-        <section>
-          <h2 className="font-poppins font-bold text-2xl mb-8" style={{ color: "var(--fg)" }}>
-            {c.tech}
-          </h2>
-          <div className="flex flex-wrap gap-4">
-            {techStack.map((tech) => (
-              <span key={tech}
-                className="px-7 py-3.5 rounded-xl text-sm font-poppins font-medium whitespace-nowrap"
-                style={{ color: "var(--fg-muted)", background: "var(--bg-2)", border: "1px solid var(--border)" }}>
-                {tech}
-              </span>
-            ))}
-          </div>
-        </section>
-
-        {/* Trademark */}
-        <section className="rounded-3xl" style={{ background: "var(--bg-2)", border: "1px solid var(--border)", padding: "clamp(1.75rem, 3vw, 2.5rem)" }}>
-          <p className="font-inter text-sm leading-relaxed" style={{ color: "var(--fg-muted)", lineHeight: 1.9 }}>
-            {c.trademark}
-          </p>
-        </section>
+      <div className="kl-container max-w-5xl py-20 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+        <p className="font-inter text-2xl font-semibold tracking-[-0.02em] text-slate-900 max-w-xl">
+          ¿Quieres trabajar con nosotros o tienes una idea?
+        </p>
+        <a href="/contact" className="inline-flex self-start sm:self-auto items-center rounded-full px-7 py-3.5 font-inter font-semibold text-white bg-slate-900 hover:bg-slate-800">
+          Escribirnos
+        </a>
       </div>
     </div>
   );

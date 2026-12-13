@@ -42,7 +42,6 @@ export default function GrupoValoresSection() {
       <section className="py-24 sm:py-32" style={{ background: "linear-gradient(180deg, #F7F8FC 0%, #FFFFFF 100%)" }}>
         <div className="kl-container max-w-6xl grid lg:grid-cols-[0.9fr_1.1fr] gap-14 items-center">
           <motion.div {...entrada} transition={{ duration: 0.6, ease: curva }}>
-            <p className="font-inter font-semibold text-[13px] uppercase tracking-[0.16em] mb-4 text-indigo-600">Un solo grupo</p>
             <h2 className="font-inter font-semibold tracking-[-0.03em] text-slate-900" style={{ fontSize: "clamp(30px, 4vw, 48px)", lineHeight: 1.08 }}>
               Cerca de la gente, serios con cada proceso.
             </h2>

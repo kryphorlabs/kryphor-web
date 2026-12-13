@@ -13,13 +13,8 @@ export default function GrupoCtaSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="relative isolate overflow-hidden rounded-[2rem] px-8 py-16 sm:px-16 sm:py-20"
-          style={{ background: "linear-gradient(120deg, #3730A3 0%, #1E1B4B 45%, #0F172A 75%, #14532D 120%)" }}
+          style={{ background: "#1E1B4B" }}
         >
-          <div className="absolute inset-0 -z-10 opacity-60" style={{
-            background:
-              "radial-gradient(40% 60% at 10% 10%, rgba(165,180,252,0.45), transparent 60%)," +
-              "radial-gradient(35% 55% at 95% 95%, rgba(74,222,128,0.30), transparent 60%)",
-          }} />
           <div className="grid lg:grid-cols-[1.2fr_1fr] gap-10 items-center">
             <div>
               <h2 className="font-inter font-semibold tracking-[-0.03em] text-white" style={{ fontSize: "clamp(30px, 4vw, 50px)", lineHeight: 1.06 }}>
