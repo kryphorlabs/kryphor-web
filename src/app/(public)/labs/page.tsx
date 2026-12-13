@@ -1,14 +1,9 @@
 import type { Metadata } from "next";
-import HeroSection from "@/components/sections/HeroSection";
-import AboutSection from "@/components/sections/AboutSection";
-import EcosystemSection from "@/components/sections/EcosystemSection";
-import ContactSection from "@/components/sections/ContactSection";
-import { ServiciosLabs, CasosLabs, ProcesoLabs } from "@/components/sections/LabsSecciones";
-
+import PaginaLabs from "@/components/labs/PaginaLabs";
 export const metadata: Metadata = {
   title: "Kryphor Labs — Desarrollo de software y soluciones digitales",
   description:
-    "Kryphor Labs es el estudio de desarrollo de software y soluciones digitales del Grupo Kryphor. Creamos aplicaciones como Mi Devocionario y productos digitales desde el Quindío.",
+    "Kryphor Labs es el estudio de desarrollo de software y soluciones digitales del Grupo Kryphor. Apps propias en Google Play como Mi Devocionario y Maru, y sistemas a la medida para negocios, desde el Quindío.",
   alternates: { canonical: "/labs" },
   openGraph: {
     title: "Kryphor Labs — Desarrollo de software y soluciones digitales",
@@ -18,15 +13,5 @@ export const metadata: Metadata = {
 };
 
 export default function LabsPage() {
-  return (
-    <>
-      <HeroSection />
-      <ServiciosLabs />
-      <CasosLabs />
-      <EcosystemSection />
-      <ProcesoLabs />
-      <AboutSection />
-      <ContactSection />
-    </>
-  );
+  return <PaginaLabs />;
 }

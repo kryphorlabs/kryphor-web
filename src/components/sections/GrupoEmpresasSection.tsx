@@ -69,7 +69,7 @@ const empresas = [
     href: "/labs",
     linea: "Tecnología",
     nombre: "Kryphor Labs",
-    desc: "Desarrollo de software y aplicaciones como Mi Devocionario.",
+    desc: "Desarrollo de software y apps propias como Mi Devocionario y Maru.",
     chips: ["Software a la medida", "Mi Devocionario", "Apps y plataformas"],
     cta: "Conocer Kryphor Labs",
     fondo: "linear-gradient(150deg, #5B54F0 0%, #4F46E5 40%, #3730A3 100%)",
