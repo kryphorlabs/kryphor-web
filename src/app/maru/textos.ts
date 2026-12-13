@@ -2,7 +2,7 @@
  * Textos de las páginas de Maru en kryphorlabs.com, en los 13 idiomas de la app.
  * Los nombres de los juegos y de los botones vienen tal cual de la app (src/i18n de Maru),
  * para que la web diga exactamente lo mismo que la persona ve en el celular.
- * Archivo generado: si cambian los textos de la app, se vuelve a generar.
+ * Si un nombre cambia en la app, se cambia aquí también en los 13 idiomas.
  */
 export const IDIOMAS_MARU = ["es","en","pt","fr","de","it","ru","tr","id","hi","ja","ko","zh"] as const;
 export type IdiomaMaru = (typeof IDIOMAS_MARU)[number];
