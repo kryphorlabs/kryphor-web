@@ -20,7 +20,7 @@ export default function GraciasMaru() {
           Tu aporte ayuda a que Maru siga creciendo con más juegos e idiomas para los abuelitos del mundo.
           PayPal te enviará el comprobante a tu correo.
         </p>
-        <Link href="/apps/maru" className="inline-flex px-7 py-3.5 rounded-full font-poppins font-semibold text-white"
+        <Link href="/maru" className="inline-flex px-7 py-3.5 rounded-full font-poppins font-semibold text-white"
           style={{ background: "linear-gradient(135deg, #E9447A, #C8174F 50%, #8E0F37)" }}>
           Volver a Maru
         </Link>

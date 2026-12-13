@@ -4,10 +4,12 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { GESTIONES_URL, GESTIONES_VISIBLE } from "@/data/gestiones";
 
-const links = [
+const links: { label: string; href: string; maru?: boolean }[] = [
   { label: "Inicio", href: "/" },
   { label: "Labs", href: "/labs" },
   { label: "Apps", href: "/apps" },
+  // Maru tiene su propia casa, con sus colores: se marca con su rubí.
+  { label: "Maru", href: "/maru", maru: true },
   ...(GESTIONES_VISIBLE ? [{ label: "Gestiones", href: GESTIONES_URL }] : []),
   { label: "Nosotros", href: "/about" },
 ];
@@ -52,6 +54,7 @@ export default function Navbar() {
             {links.map(link => (
               <a key={link.label} href={link.href}
                 className="nav-link font-inter font-medium text-[15px] text-slate-600 hover:text-slate-900 transition-colors py-1">
+                {link.maru && <span aria-hidden className="inline-block w-2 h-2 mr-1.5 rotate-45 rounded-[2px] align-middle" style={{ background: "#C8174F" }} />}
                 {link.label}
               </a>
             ))}
@@ -84,6 +87,7 @@ export default function Navbar() {
               {links.map(link => (
                 <a key={link.label} href={link.href} onClick={() => setOpen(false)}
                   className="py-3 font-inter text-base text-slate-700">
+                  {link.maru && <span aria-hidden className="inline-block w-2 h-2 mr-1.5 rotate-45 rounded-[2px] align-middle" style={{ background: "#C8174F" }} />}
                   {link.label}
                 </a>
               ))}

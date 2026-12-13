@@ -32,17 +32,14 @@ export interface Resultado { uid: string; p?: number; s?: number; fin: number }
 export interface Sala {
   juego: string;
   modo: "pareja" | "grupo";
+  /** Idioma en que juega la sala (el de quien la creó): la pantalla grande se pone en ese. */
+  idioma?: string;
   estado: "esperando" | "jugando" | "stop" | "terminada";
   letra?: string;
   inicio?: number;
   jugadores: Jugador[];
   resultados: Resultado[];
 }
-
-export const NOMBRES_JUEGO: Record<string, string> = {
-  stop: "Stop Maru", sopa: "Sopa de letras", ordena: "Ordena las letras", sudoku: "Sudoku",
-  calculo: "Pequeñas cuentas", botellas: "Botellas de colores", parqueo: "Saca el carro", laberinto: "Laberinto",
-};
 
 /** Pruebas en este computador: ?emu=1 en localhost usa el emulador de Firebase. */
 const usarEmulador = () => typeof window !== "undefined" && location.hostname === "localhost" && location.search.includes("emu=1");
@@ -68,6 +65,7 @@ export async function escucharSala(codigo: string, alCambiar: (s: Sala | null) =
     alCambiar({
       juego: v.juego,
       modo: v.modo,
+      idioma: typeof v.idioma === "string" ? v.idioma : undefined,
       estado: v.estado,
       letra: v.letra,
       inicio: v.inicio,

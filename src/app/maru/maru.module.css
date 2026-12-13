@@ -28,3 +28,9 @@
 .codigo { font-weight: 900; font-size: 54px; letter-spacing: 0.12em; margin: 0; }
 .pequeno { color: #ffd3df; font-size: 15px; margin: 0; }
 .pequeno a { color: #fff; }
+/* Idioma: arriba a la derecha, sin estorbar. */
+.pagina { position: relative; }
+.idioma { position: absolute; top: 18px; right: 18px; display: inline-flex; align-items: center; gap: 8px; color: #ffd3df; font-size: 16px; }
+.idioma select { font: inherit; font-weight: 800; color: #fff; background: rgba(255, 255, 255, 0.08); border: 2px solid rgba(255, 211, 223, 0.35); border-radius: 999px; padding: 6px 12px; }
+.idioma select option { color: #2b0614; }
+.idioma select:focus-visible { outline: 4px solid #f5b400; outline-offset: 2px; }

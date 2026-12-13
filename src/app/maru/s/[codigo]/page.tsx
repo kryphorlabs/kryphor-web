@@ -5,8 +5,8 @@ import Invitacion from "./Invitacion";
 export const runtime = "edge";
 
 export const metadata: Metadata = {
-  title: "Te invitaron a jugar en Maru",
-  description: "Entra a la sala con tu celular. Si no tienes Maru, descárgala gratis y entrarás sola a la sala.",
+  title: "Maru 💎",
+  description: "Te invitaron a jugar en Maru · You’re invited to play in Maru · Você foi convidado para jogar na Maru",
   robots: { index: false, follow: false },
 };
 

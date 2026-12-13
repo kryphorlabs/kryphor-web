@@ -90,3 +90,8 @@
 @media (prefers-reduced-motion: reduce) {
   .jugador, .escalon { animation: none; }
 }
+/* Cambiar el idioma de la pantalla (por defecto, el de la sala). */
+.idioma { display: inline-flex; align-items: center; gap: 8px; font-size: clamp(16px, 1.4vw, 22px); color: var(--rosa); }
+.idioma select { font: inherit; font-weight: 800; color: #fff; background: rgba(255, 255, 255, 0.08); border: 2px solid rgba(255, 211, 223, 0.35); border-radius: 999px; padding: 6px 14px; }
+.idioma select option { color: #2b0614; }
+.idioma select:focus-visible { outline: 4px solid #f5b400; outline-offset: 2px; }

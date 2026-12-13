@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import GrupoHeroSection from "@/components/sections/GrupoHeroSection";
 import GrupoEmpresasSection from "@/components/sections/GrupoEmpresasSection";
+import MaruFranjaSection from "@/components/sections/MaruFranjaSection";
 import GrupoValoresSection from "@/components/sections/GrupoValoresSection";
 import GrupoCtaSection from "@/components/sections/GrupoCtaSection";
 
@@ -13,6 +14,7 @@ export default function HomePage() {
     <>
       <GrupoHeroSection />
       <GrupoEmpresasSection />
+      <MaruFranjaSection />
       <GrupoValoresSection />
       <GrupoCtaSection />
     </>
