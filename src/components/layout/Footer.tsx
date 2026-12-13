@@ -77,7 +77,7 @@ export default function Footer() {
         <div className="mt-16 pt-8 border-t flex flex-col sm:flex-row gap-3 justify-between"
           style={{ borderColor: "rgba(255,255,255,0.08)" }}>
           <p className="font-inter text-[13px] text-slate-500">© 2026 Grupo Kryphor. Todos los derechos reservados.</p>
-          <p className="font-inter text-[13px] text-slate-500">{GESTIONES_VISIBLE ? "Kryphor Labs® · Kryphor Gestiones" : "Kryphor Labs®"}</p>
+          <p className="font-inter text-[13px] text-slate-500">{GESTIONES_VISIBLE ? "Kryphor Labs y Kryphor Gestiones" : "Kryphor Labs"}</p>
         </div>
       </div>
     </footer>
