@@ -1,0 +1,18 @@
+.pagina {
+  max-width: 760px; margin: 0 auto; padding: 32px 22px 64px;
+  font-family: var(--fuente-cuida), system-ui, sans-serif; font-size: 18px; line-height: 1.6;
+  color: #14213d; background: #fff;
+}
+.pagina a { color: #1f4fa3; text-underline-offset: 3px; }
+.pagina a:focus-visible { outline: 3px solid #1f4fa3; outline-offset: 3px; }
+.idiomas { display: flex; gap: 18px; flex-wrap: wrap; font-weight: 700; margin-bottom: 8px; }
+.version { padding-top: 32px; scroll-margin-top: 8px; }
+.version + .version { border-top: 1px solid #d3dbe8; margin-top: 48px; }
+.version h1, .version h2 { font-family: inherit; font-weight: 700; }
+.version h1 { font-size: clamp(28px, 4.4vw, 38px); line-height: 1.15; margin: 0; }
+.fecha { color: #4a5873; margin: 8px 0 0; }
+.version h2 { font-size: 22px; margin: 32px 0 8px; }
+.version p { margin: 0 0 12px; }
+.version ul { margin: 0 0 12px; padding-left: 24px; }
+.version li { margin-bottom: 6px; }
+.pie { margin-top: 48px; color: #4a5873; }
