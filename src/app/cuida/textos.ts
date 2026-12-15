@@ -57,7 +57,7 @@ type Textos = {
 export const TEXTOS: Record<IdiomaCuida, Textos> = {
   es: {
     idioma: "Idioma",
-    promesa: "Tu papá está bien, aunque estés lejos.",
+    promesa: "Los tuyos están bien, aunque estés lejos.",
     bajada:
       "Maru Cuida le recuerda a tus papás sus pastillas y sus citas, y te avisa a ti si algo no pasó. Toda la familia cuida junta, cada quien desde su celular.",
     pronto: "Muy pronto en Google Play",
@@ -115,7 +115,7 @@ export const TEXTOS: Record<IdiomaCuida, Textos> = {
   },
   en: {
     idioma: "Language",
-    promesa: "Your dad is okay, even when you’re far away.",
+    promesa: "Your loved ones are okay, even when you’re far away.",
     bajada:
       "Maru Cuida reminds your parents about their pills and appointments, and lets you know when something didn’t happen. The whole family cares together, each from their own phone.",
     pronto: "Coming soon to Google Play",
@@ -173,7 +173,7 @@ export const TEXTOS: Record<IdiomaCuida, Textos> = {
   },
   pt: {
     idioma: "Idioma",
-    promesa: "Seu pai está bem, mesmo com você longe.",
+    promesa: "Os seus estão bem, mesmo com você longe.",
     bajada:
       "O Maru Cuida lembra seus pais dos remédios e das consultas, e avisa você quando algo não aconteceu. A família toda cuida junta, cada um no seu celular.",
     pronto: "Em breve no Google Play",
