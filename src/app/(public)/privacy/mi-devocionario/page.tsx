@@ -25,7 +25,7 @@ export default function PrivacidadMiDevocionarioPage() {
             Mi Devocionario
           </p>
           <p className="font-inter text-sm" style={{ color: "var(--fg-muted)" }}>
-            Última actualización: mayo de 2026
+            Última actualización: diciembre de 2026
           </p>
         </div>
 
@@ -39,7 +39,7 @@ export default function PrivacidadMiDevocionarioPage() {
               1. Información que recopilamos
             </h2>
             <p className="mb-3">
-              Mi Devocionario <strong style={{ color: "var(--fg)" }}>no recopila ni transmite información personal identificable</strong> a servidores externos.
+              Mi Devocionario <strong style={{ color: "var(--fg)" }}>no pide cuenta ni correo</strong>. Solo si usas «Rezar en grupo» o «En su memoria» se guardan algunos datos en internet, como se explica en el punto 2.
             </p>
             <p className="mb-3">La app almacena localmente en tu dispositivo:</p>
             <ul className="list-disc list-inside space-y-2 ml-4">
@@ -49,14 +49,39 @@ export default function PrivacidadMiDevocionarioPage() {
               <li>Tu nombre de usuario, si decides ingresarlo (opcional)</li>
             </ul>
             <p className="mt-3">
-              Esta información nunca sale de tu dispositivo y no se envía a ningún servidor.
+              Esta información no sale de tu dispositivo.
             </p>
           </section>
 
           <section>
             <h2 className="font-poppins font-bold text-xl mb-3"
               style={{ color: "var(--fg)" }}>
-              2. Publicidad (Google AdMob)
+              2. Lo que compartes con otras personas
+            </h2>
+            <p className="mb-3">
+              Estas dos opciones usan Firebase (Google) con un identificador anónimo del dispositivo. Nada de esto se usa
+              para publicidad.
+            </p>
+            <p className="mb-3">
+              <strong style={{ color: "var(--fg)" }}>Rezar en grupo.</strong> Se guardan el código del grupo, el nombre que escribas, qué se está rezando y en qué
+              oración va. Solo lo ve quien tiene el código. Al salir del grupo se borra tu nombre de la lista.
+            </p>
+            <p className="mb-3">
+              <strong style={{ color: "var(--fg)" }}>En su memoria.</strong> Quien crea un recuerdo guarda el nombre de la persona que falleció. Quienes tienen el
+              código o el enlace pueden leer el recuerdo y dejar unas palabras, desde la app o desde kryphorlabs.com/memoria,
+              con el nombre con que quieran firmar. El recuerdo se conserva hasta que quien lo creó lo borre.
+            </p>
+            <p>
+              Cada persona puede quitar lo que escribió desde el mismo dispositivo. Quien creó el recuerdo puede quitar
+              cualquier mensaje, dejar de recibir más o borrarlo todo desde la app. Cualquiera puede reportar un mensaje. Si
+              necesitas ayuda para borrar un recuerdo, escríbenos con el código a kryphorlabs@gmail.com.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="font-poppins font-bold text-xl mb-3"
+              style={{ color: "var(--fg)" }}>
+              3. Publicidad (Google AdMob)
             </h2>
             <p className="mb-3">
               Mi Devocionario muestra anuncios proporcionados por <strong style={{ color: "var(--fg)" }}>Google AdMob</strong> para mantenerse gratuita.
@@ -86,7 +111,7 @@ export default function PrivacidadMiDevocionarioPage() {
           <section>
             <h2 className="font-poppins font-bold text-xl mb-3"
               style={{ color: "var(--fg)" }}>
-              3. Notificaciones
+              4. Notificaciones
             </h2>
             <p>
               Si activas el recordatorio diario de oración, la app programa una{" "}
@@ -99,12 +124,12 @@ export default function PrivacidadMiDevocionarioPage() {
           <section>
             <h2 className="font-poppins font-bold text-xl mb-3"
               style={{ color: "var(--fg)" }}>
-              4. Permisos de la aplicación
+              5. Permisos de la aplicación
             </h2>
             <ul className="list-disc list-inside space-y-2 ml-4">
               <li>
                 <strong style={{ color: "var(--fg)" }}>INTERNET</strong> — necesario para
-                mostrar publicidad de AdMob
+                mostrar publicidad de AdMob, rezar en grupo y compartir recuerdos
               </li>
               <li>
                 <strong style={{ color: "var(--fg)" }}>POST_NOTIFICATIONS</strong> — para
@@ -124,7 +149,7 @@ export default function PrivacidadMiDevocionarioPage() {
           <section>
             <h2 className="font-poppins font-bold text-xl mb-3"
               style={{ color: "var(--fg)" }}>
-              5. Menores de edad
+              6. Menores de edad
             </h2>
             <p>
               Mi Devocionario es apta para todo público. No recopilamos intencionalmente datos
@@ -136,10 +161,10 @@ export default function PrivacidadMiDevocionarioPage() {
           <section>
             <h2 className="font-poppins font-bold text-xl mb-3"
               style={{ color: "var(--fg)" }}>
-              6. Derechos sobre tus datos
+              7. Derechos sobre tus datos
             </h2>
             <p className="mb-3">
-              Dado que los datos se almacenan localmente en tu dispositivo, puedes eliminarlos en
+              Los datos que se guardan en tu dispositivo puedes eliminarlos en
               cualquier momento desde:{" "}
               <strong style={{ color: "var(--fg)" }}>
                 Configuración → Datos → Restablecer progreso
@@ -161,7 +186,7 @@ export default function PrivacidadMiDevocionarioPage() {
           <section>
             <h2 className="font-poppins font-bold text-xl mb-3"
               style={{ color: "var(--fg)" }}>
-              7. Cambios a esta política
+              8. Cambios a esta política
             </h2>
             <p>
               Cualquier actualización será publicada en esta página. El uso continuado de la app
@@ -172,7 +197,7 @@ export default function PrivacidadMiDevocionarioPage() {
           <section>
             <h2 className="font-poppins font-bold text-xl mb-3"
               style={{ color: "var(--fg)" }}>
-              8. Contacto
+              9. Contacto
             </h2>
             <p>
               Desarrollado por{" "}
