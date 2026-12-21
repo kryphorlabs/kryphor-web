@@ -20,7 +20,7 @@ const versiones: Version[] = [
     idioma: "Español",
     ancla: "es",
     titulo: "Política de privacidad de Maru Cuida",
-    actualizado: "Última actualización: 14 de diciembre de 2026",
+    actualizado: "Última actualización: 21 de diciembre de 2026",
     secciones: [
       {
         titulo: "1. Quiénes somos",
@@ -50,7 +50,9 @@ const versiones: Version[] = [
           "Contactos de emergencia: nombre, teléfono y parentesco.",
           "«Estoy bien» y botón de emergencia: el día y la hora en que se tocaron, y quién los tocó.",
           "De quienes cuidan: el nombre que escriben y su permiso (administrador, cuidador o solo ver).",
-          "Una dirección de notificaciones de cada celular, para poder avisarle.",
+          "Una dirección de notificaciones de cada celular, su idioma y su zona horaria, para poder avisarle a la hora correcta (incluido el resumen de las 9 de la noche, que se puede apagar).",
+          "Con Premium Familiar, si la familia los usa: cuántas pastillas quedan en casa; medidas de salud (presión, azúcar, peso, temperatura, oxígeno y pulso) con la fecha y quién las anotó; y las notas del muro de la familia.",
+          "Si se instala la app desde el enlace de invitación, Google Play le pasa a la app el código de 6 números, para que no haya que escribirlo. No se usa para nada más.",
         ],
       },
       {
@@ -62,6 +64,7 @@ const versiones: Version[] = [
           "Ninguno es obligatorio: la app funciona aunque no se llene la ficha ni se tome la foto.",
           "Se tratan con el consentimiento de la persona cuidada o de quien la representa. Quien crea un perfil para otra persona declara que cuenta con su autorización o que es su representante o cuidador.",
           "Solo se usan para lo que se explica en esta política: recordar y avisar a la familia.",
+          "Las medidas de salud se guardan tal como la familia las escribe. Maru Cuida no las interpreta ni dice si un valor está bien o mal.",
         ],
       },
       {
@@ -78,6 +81,12 @@ const versiones: Version[] = [
           "El celular guarda una copia de lo último que vio, para que la app funcione sin internet.",
           "Un servicio de Kryphor Labs, en servidores propios en Colombia, revisa cada minuto si una toma o un «Estoy bien» no se confirmó, y envía el aviso por Firebase Cloud Messaging (de Google). Ese servicio no guarda copias de los datos: solo anota qué avisos ya envió, y esas notas se borran a los 3 días.",
           "Firebase trata los datos según la política de Google: https://firebase.google.com/support/privacy",
+        ],
+      },
+      {
+        titulo: "6a. Pagos de Premium Familiar",
+        parrafos: [
+          "La suscripción se paga con Google Play. Google procesa el pago: nosotros nunca vemos ni guardamos datos de tarjetas. La app nos entrega un comprobante de la compra, que nuestro servicio consulta con Google Play para saber hasta qué fecha está vigente. Guardamos ese comprobante y esa fecha mientras la suscripción exista.",
         ],
       },
       {
@@ -101,7 +110,7 @@ const versiones: Version[] = [
       {
         titulo: "9. Cuánto tiempo se guardan y cómo borrarlos",
         parrafos: [
-          "Los datos se guardan mientras exista el perfil. El administrador puede borrar un perfil desde la app, y con eso se borra todo lo suyo: medicamentos, historial, fotos, citas, ficha, contactos y avisos. Cualquiera puede salirse de un perfil cuando quiera.",
+          "Los datos se guardan mientras exista el perfil. El administrador puede borrar un perfil desde la app, y con eso se borra todo lo suyo: medicamentos, historial, fotos, citas, ficha, contactos, medidas de salud, notas del muro y avisos. Cualquiera puede salirse de un perfil cuando quiera.",
           "Si desinstalas la app sin borrar nada, o quieres que borremos tus datos, escríbenos a " + CORREO + " y lo hacemos en un plazo máximo de 15 días hábiles.",
         ],
       },
@@ -129,7 +138,7 @@ const versiones: Version[] = [
     idioma: "English",
     ancla: "en",
     titulo: "Maru Cuida Privacy Policy",
-    actualizado: "Last updated: December 14, 2026",
+    actualizado: "Last updated: December 21, 2026",
     secciones: [
       {
         titulo: "1. Who we are",
@@ -159,7 +168,9 @@ const versiones: Version[] = [
           "Emergency contacts: name, phone and relationship.",
           "“I’m OK” and the emergency button: the day and time they were pressed, and by whom.",
           "For caregivers: the name they type and their permission (admin, caregiver or view only).",
-          "A notification address for each phone, so it can be alerted.",
+          "A notification address for each phone, its language and time zone, so alerts arrive at the right time (including the 9 p.m. summary, which can be turned off).",
+          "With Family Premium, if the family uses them: how many pills are left at home; health readings (blood pressure, sugar, weight, temperature, oxygen and pulse) with the date and who entered them; and the notes on the family wall.",
+          "If the app is installed from the invitation link, Google Play passes the 6-digit code to the app so nobody has to type it. It is not used for anything else.",
         ],
       },
       {
@@ -171,6 +182,7 @@ const versiones: Version[] = [
           "None of it is required: the app works without filling in the card or taking the photo.",
           "They are processed with the consent of the person cared for or of whoever represents them. Whoever creates a profile for someone else declares that they have that person’s authorization or are their representative or caregiver.",
           "They are used only for what this policy explains: reminding and alerting the family.",
+          "Health readings are stored exactly as the family enters them. Maru Cuida does not interpret them or say whether a value is good or bad.",
         ],
       },
       {
@@ -187,6 +199,12 @@ const versiones: Version[] = [
           "The phone keeps a copy of what it last saw, so the app works without internet.",
           "A Kryphor Labs service, on our own servers in Colombia, checks every minute whether a dose or an “I’m OK” was not confirmed, and sends the alert through Google’s Firebase Cloud Messaging. That service keeps no copy of the data: it only notes which alerts it has sent, and those notes are deleted after 3 days.",
           "Firebase handles data under Google’s policy: https://firebase.google.com/support/privacy",
+        ],
+      },
+      {
+        titulo: "6a. Family Premium payments",
+        parrafos: [
+          "The subscription is paid through Google Play. Google processes the payment: we never see or store card details. The app gives us a purchase receipt, which our service checks with Google Play to know until what date it is valid. We keep that receipt and that date while the subscription exists.",
         ],
       },
       {
@@ -210,7 +228,7 @@ const versiones: Version[] = [
       {
         titulo: "9. How long it’s kept and how to delete it",
         parrafos: [
-          "Data is kept while the profile exists. The admin can delete a profile from the app, which deletes everything in it: medicines, history, photos, appointments, card, contacts and alerts. Anyone can leave a profile at any time.",
+          "Data is kept while the profile exists. The admin can delete a profile from the app, which deletes everything in it: medicines, history, photos, appointments, card, contacts, health readings, wall notes and alerts. Anyone can leave a profile at any time.",
           "If you uninstall the app without deleting anything, or want us to delete your data, write to " + CORREO + " and we will do it within 15 business days.",
         ],
       },
@@ -238,7 +256,7 @@ const versiones: Version[] = [
     idioma: "Português",
     ancla: "pt",
     titulo: "Política de privacidade do Maru Cuida",
-    actualizado: "Última atualização: 14 de dezembro de 2026",
+    actualizado: "Última atualização: 21 de dezembro de 2026",
     secciones: [
       {
         titulo: "1. Quem somos",
@@ -268,7 +286,9 @@ const versiones: Version[] = [
           "Contatos de emergência: nome, telefone e parentesco.",
           "«Estou bem» e botão de emergência: o dia e a hora em que foram tocados, e por quem.",
           "De quem cuida: o nome que escreve e sua permissão (administrador, cuidador ou só ver).",
-          "Um endereço de notificações de cada celular, para poder avisá-lo.",
+          "Um endereço de notificações de cada celular, seu idioma e fuso horário, para que os avisos cheguem na hora certa (incluindo o resumo das 9 da noite, que pode ser desligado).",
+          "Com o Premium Família, se a família usar: quantos remédios restam em casa; medições de saúde (pressão, glicose, peso, temperatura, oxigênio e pulso) com a data e quem anotou; e os recados do mural da família.",
+          "Se o app for instalado pelo link de convite, o Google Play passa ao app o código de 6 números, para que ninguém precise digitá-lo. Não é usado para mais nada.",
         ],
       },
       {
@@ -280,6 +300,7 @@ const versiones: Version[] = [
           "Nenhum é obrigatório: o app funciona sem preencher a ficha nem tirar a foto.",
           "São tratados com o consentimento da pessoa cuidada ou de quem a representa. Quem cria um perfil para outra pessoa declara ter a autorização dela ou ser seu representante ou cuidador.",
           "São usados apenas para o que esta política explica: lembrar e avisar a família.",
+          "As medições de saúde são guardadas exatamente como a família as anota. O Maru Cuida não as interpreta nem diz se um valor está bom ou ruim.",
         ],
       },
       {
@@ -296,6 +317,12 @@ const versiones: Version[] = [
           "O celular guarda uma cópia do que viu por último, para o app funcionar sem internet.",
           "Um serviço da Kryphor Labs, em servidores próprios na Colômbia, verifica a cada minuto se uma dose ou um «Estou bem» não foi confirmado, e envia o aviso pelo Firebase Cloud Messaging, do Google. Esse serviço não guarda cópias dos dados: só anota quais avisos já enviou, e essas notas são apagadas após 3 dias.",
           "O Firebase trata os dados conforme a política do Google: https://firebase.google.com/support/privacy",
+        ],
+      },
+      {
+        titulo: "6a. Pagamentos do Premium Família",
+        parrafos: [
+          "A assinatura é paga pelo Google Play. O Google processa o pagamento: nunca vemos nem guardamos dados de cartão. O app nos entrega um comprovante da compra, que nosso serviço consulta no Google Play para saber até que data é válida. Guardamos esse comprovante e essa data enquanto a assinatura existir.",
         ],
       },
       {
@@ -319,7 +346,7 @@ const versiones: Version[] = [
       {
         titulo: "9. Por quanto tempo e como apagar",
         parrafos: [
-          "Os dados ficam guardados enquanto o perfil existir. O administrador pode apagar um perfil pelo app, e com isso apaga tudo dele: remédios, histórico, fotos, consultas, ficha, contatos e avisos. Qualquer pessoa pode sair de um perfil quando quiser.",
+          "Os dados ficam guardados enquanto o perfil existir. O administrador pode apagar um perfil pelo app, e com isso apaga tudo dele: remédios, histórico, fotos, consultas, ficha, contatos, medições de saúde, recados do mural e avisos. Qualquer pessoa pode sair de um perfil quando quiser.",
           "Se você desinstalar o app sem apagar nada, ou quiser que apaguemos seus dados, escreva para " + CORREO + " e faremos isso em no máximo 15 dias úteis.",
         ],
       },
@@ -366,7 +393,7 @@ export default function Page() {
             ))}
           </article>
         ))}
-        <p className={e.pie}><a href="/cuida">Maru Cuida</a> · Kryphor Labs</p>
+        <p className={e.pie}><a href="/cuida">Maru Cuida</a> · <a href="/cuida/terminos">Términos / Terms</a> · Kryphor Labs</p>
       </main>
     </div>
   );

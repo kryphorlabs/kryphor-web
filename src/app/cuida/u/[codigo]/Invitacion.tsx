@@ -2,7 +2,7 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { SelectorIdioma, useIdiomaCuida } from "../../idioma";
-import { intentoAbrirCuida, PLAY_CUIDA } from "../../textos";
+import { intentoAbrirCuida, playConCodigo } from "../../textos";
 import e from "../../cuida.module.css";
 
 /**
@@ -34,13 +34,13 @@ export default function Invitacion({ codigo }: { codigo: string }) {
               {android ? (
                 <>
                   <a className={e.principal} href={intentoAbrirCuida(codigo)}>{t.abrir}</a>
-                  <a className={e.secundario} href={PLAY_CUIDA}>{t.instalar}</a>
+                  <a className={e.secundario} href={playConCodigo(codigo)}>{t.instalar}</a>
                   <p>{t.despues}</p>
                 </>
               ) : (
                 <>
                   <p>{t.soloAndroid}</p>
-                  <a className={e.secundario} href={PLAY_CUIDA}>{t.instalar}</a>
+                  <a className={e.secundario} href={playConCodigo(codigo)}>{t.instalar}</a>
                 </>
               )}
               <p className={e.etiqueta}>{t.vence}</p>

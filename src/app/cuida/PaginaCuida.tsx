@@ -97,7 +97,8 @@ export default function PaginaCuida() {
       <footer className={e.pie}>
         <p className={e.medico}>{t.medico}</p>
         <p>
-          <a href={`/cuida/privacidad?l=${idioma}`}>{t.privacidad}</a>
+          <a href={`/cuida/privacidad?l=${idioma}`}>{t.privacidad}</a>{" · "}
+          <a href={`/cuida/terminos?l=${idioma}`}>{t.terminos}</a>
         </p>
         <p className={e.suave}>{t.hecho}</p>
       </footer>

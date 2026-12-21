@@ -14,9 +14,13 @@ export function elegirIdioma(candidatos: (string | null | undefined)[]): IdiomaC
 
 export const PLAY_CUIDA = "https://play.google.com/store/apps/details?id=com.marucuida.app";
 
-/** Abre Maru Cuida en "Tengo un código" con el código escrito; si no está instalada, Google Play. */
+/** Google Play con el código adentro: al instalar y abrir la app por primera vez, el código ya viene escrito. */
+export const playConCodigo = (codigo: string) =>
+  /^\d{6}$/.test(codigo) ? `${PLAY_CUIDA}&referrer=${encodeURIComponent(`codigo=${codigo}`)}` : PLAY_CUIDA;
+
+/** Abre Maru Cuida en "Tengo un código" con el código escrito; si no está instalada, Google Play (con el código). */
 export const intentoAbrirCuida = (codigo: string) =>
-  `intent://unirme?c=${codigo}#Intent;scheme=marucuida;package=com.marucuida.app;S.browser_fallback_url=${encodeURIComponent(PLAY_CUIDA)};end`;
+  `intent://unirme?c=${codigo}#Intent;scheme=marucuida;package=com.marucuida.app;S.browser_fallback_url=${encodeURIComponent(playConCodigo(codigo))};end`;
 
 type Textos = {
   idioma: string;
@@ -42,6 +46,7 @@ type Textos = {
   no: string[];
   medico: string;
   privacidad: string;
+  terminos: string;
   hecho: string;
   // invitación
   invitaron: string;
@@ -103,6 +108,7 @@ export const TEXTOS: Record<IdiomaCuida, Textos> = {
     ],
     medico: "Maru Cuida no reemplaza al médico. Ante cualquier duda sobre un medicamento, consulta a un profesional de la salud.",
     privacidad: "Política de privacidad",
+    terminos: "Términos del servicio",
     hecho: "Hecha en Quindío, Colombia, por Kryphor Labs.",
     invitaron: "Te invitaron a cuidar en familia",
     codigoDe: "Código para unirte",
@@ -161,6 +167,7 @@ export const TEXTOS: Record<IdiomaCuida, Textos> = {
     ],
     medico: "Maru Cuida does not replace a doctor. If you have any question about a medicine, ask a health professional.",
     privacidad: "Privacy policy",
+    terminos: "Terms of service",
     hecho: "Made in Quindío, Colombia, by Kryphor Labs.",
     invitaron: "You’re invited to care as a family",
     codigoDe: "Code to join",
@@ -219,6 +226,7 @@ export const TEXTOS: Record<IdiomaCuida, Textos> = {
     ],
     medico: "O Maru Cuida não substitui o médico. Em caso de dúvida sobre um remédio, consulte um profissional de saúde.",
     privacidad: "Política de privacidade",
+    terminos: "Termos de serviço",
     hecho: "Feito em Quindío, Colômbia, pela Kryphor Labs.",
     invitaron: "Você foi convidado para cuidar em família",
     codigoDe: "Código para entrar",
