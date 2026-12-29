@@ -81,6 +81,24 @@ export default function PrivacidadMiDevocionarioPage() {
           <section>
             <h2 className="font-poppins font-bold text-xl mb-3"
               style={{ color: "var(--fg)" }}>
+              2.1. Oraciones en voz alta
+            </h2>
+            <p className="mb-3">
+              Las oraciones se escuchan con audios ya grabados que la app descarga de nuestro servidor; para eso no se envía
+              ningún dato tuyo.
+            </p>
+            <p>
+              Si escribes los nombres de tus seres queridos en una novena, para decirlos con la misma voz la app envía solo
+              esos nombres y el idioma a nuestro servidor, que los convierte en audio con el servicio de voz de{" "}
+              <strong style={{ color: "var(--fg)" }}>Microsoft Azure</strong>. No guardamos los nombres ni registros de esas
+              solicitudes; el audio queda guardado solo en tu teléfono para no pedirlo otra vez. Si no hay conexión, los dice
+              la voz de tu teléfono.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="font-poppins font-bold text-xl mb-3"
+              style={{ color: "var(--fg)" }}>
               3. Publicidad (Google AdMob)
             </h2>
             <p className="mb-3">
@@ -129,7 +147,7 @@ export default function PrivacidadMiDevocionarioPage() {
             <ul className="list-disc list-inside space-y-2 ml-4">
               <li>
                 <strong style={{ color: "var(--fg)" }}>INTERNET</strong> — necesario para
-                mostrar publicidad de AdMob, rezar en grupo y compartir recuerdos
+                mostrar publicidad de AdMob, rezar en grupo, compartir recuerdos y descargar los audios de las oraciones
               </li>
               <li>
                 <strong style={{ color: "var(--fg)" }}>POST_NOTIFICATIONS</strong> — para
