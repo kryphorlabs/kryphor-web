@@ -84,15 +84,16 @@ export default function PrivacidadMiDevocionarioPage() {
               2.1. Oraciones en voz alta
             </h2>
             <p className="mb-3">
-              Las oraciones se escuchan con audios ya grabados que la app descarga de nuestro servidor; para eso no se envía
-              ningún dato tuyo.
+              Las oraciones se escuchan con audios ya grabados que la app descarga de nuestro servidor o de Cloudflare; para eso
+              no se envía ningún dato tuyo.
             </p>
             <p>
-              Si escribes los nombres de tus seres queridos en una novena, para decirlos con la misma voz la app envía solo
-              esos nombres y el idioma a nuestro servidor, que los convierte en audio con el servicio de voz de{" "}
-              <strong style={{ color: "var(--fg)" }}>Microsoft Azure</strong>. No guardamos los nombres ni registros de esas
-              solicitudes; el audio queda guardado solo en tu teléfono para no pedirlo otra vez. Si no hay conexión, los dice
-              la voz de tu teléfono.
+              Si escribes tu intención o los nombres de tus seres queridos, para decirlos con la misma voz la app envía solo
+              ese texto y el idioma a nuestro servidor, que lo convierte en audio con el servicio de voz de{" "}
+              <strong style={{ color: "var(--fg)" }}>Microsoft Azure</strong>. No guardamos registros de esas solicitudes ni
+              quién las hizo; el audio queda guardado en tu teléfono para no pedirlo otra vez. Solo cuando una misma frase la
+              piden al menos tres personas distintas (por ejemplo, «por las benditas almas del purgatorio») guardamos su audio
+              para decirla más rápido a todos, sin saber quién la pidió. Si no hay conexión, lo dice la voz de tu teléfono.
             </p>
           </section>
 
